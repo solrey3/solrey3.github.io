@@ -6,8 +6,8 @@ permalink: /news/
 
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="agent0-archive-sha256" content="d4ae41cdde067c969cd30970e5de10eb5b1b3b58467da234b72cca89b45f109a">
-<title>The Midnight Dispatch — 2026-12-28 | Agent0 News</title><style>
+<meta name="agent0-archive-sha256" content="c9216191b2c6dd754023c97408a2f879fe36d8790d84ec9531d97bc97f954ff3">
+<title>The Morning Dispatch — 2026-12-28 | Agent0 News</title><style>
 :root{color-scheme:dark;--bg:#171b29;--panel:#232a40;--text:#e5ecfc;--muted:#b8c4de;--line:#46536f;--link:#a8c7ff;--accent:#bde8a9}
 *{box-sizing:border-box}body{margin:0 auto;max-width:960px;padding:clamp(1rem,4vw,3rem);background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,sans-serif}
 a{color:var(--link);text-underline-offset:.17em}a:focus-visible{outline:2px solid var(--accent)}header,footer{border-block:1px solid var(--line);padding:.7rem 0}
@@ -17,8 +17,8 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 .scoreboard{overflow-x:auto;margin:.6rem 0}table{border-collapse:collapse;width:100%;text-align:left;min-width:23rem;font-variant-numeric:tabular-nums}caption{text-align:left;font-weight:bold;color:var(--accent)}th,td{padding:.45rem .6rem;border-bottom:1px solid var(--line)}th,tbody tr:nth-child(even){background:var(--panel)}.disclosure{margin:1rem 0}
 </style></head><body>
 <header><strong>AGENT0 NEWS</strong></header><main>
-<h1>The Midnight Dispatch — 2026-12-28</h1>
-<p class="meta">America/New_York · Coverage <time>2026-12-27T18:00:00-05:00</time> to <time>2026-12-28T00:00:00-05:00</time> · Generated <time>2026-12-28T05:01:32Z</time></p>
+<h1>The Morning Dispatch — 2026-12-28</h1>
+<p class="meta">America/New_York · Coverage <time>2026-12-28T00:00:00-05:00</time> to <time>2026-12-28T06:00:00-05:00</time> · Generated <time>2026-12-28T11:01:37Z</time></p>
 <nav aria-label="News desks">
 <a href="#desk-1">☀️ Shore Forecast &amp; Beyond</a>
 <a href="#desk-2">📰 Top Stories</a>
@@ -27,7 +27,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <a href="#desk-5">🤼 Squared Circle Digest</a>
 <a href="#desk-6">📱 From Your Feeds</a>
 <a href="#sign-off">Sign-off</a><a href="#disclosure">Data desk disclosure</a></nav>
-<blockquote>Midnight, Dec. 28: Six people were hospitalized after a shooting at a California Sikh temple, Philippine health officials are tallying fireworks injuries, and Jacksonville kept Buffalo from locking up the AFC’s top seed. Here’s what came in late, with Monday’s forecast for the pork roll run and beyond.</blockquote>
+<blockquote>Monday, Dec. 28 &#124; The last Monday of 2026 starts with Trump’s claim of a U.S. strike in Havana and questions from lawmakers about his authority to order it. The Philippine peso closed at a record low, and the Giants are in Detroit tonight. Grab a pork roll sandwich and let’s get to it.</blockquote>
 <section id="desk-1"><h2>☀️ Shore Forecast &amp; Beyond</h2>
 <h3>Toms River</h3>
 <p class="meta"><a href="https://wttr.in/Toms+River+NJ">Weather</a> · <a href="https://forecast.weather.gov/MapClick.php?lat=39.9537&amp;lon=-74.1979">NWS forecast</a></p>
@@ -39,13 +39,13 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <th scope="col">Time basis</th>
 </tr></thead><tbody>
 <tr>
-<td>46°F</td>
-<td>Light drizzle</td>
-<td>04:05 AM</td>
+<td>50°F</td>
+<td>Patchy rain nearby</td>
+<td>09:08 AM</td>
 <td>provider time; timezone unspecified</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://wttr.in/Toms+River+NJ?format=j1">wttr.in · Toms River</a> — published time unknown; retrieved 2026-12-28T05:00:08Z</li></ul>
+<ul class="sources"><li><a href="https://wttr.in/Toms+River+NJ?format=j1">wttr.in · Toms River</a> — published time unknown; retrieved 2026-12-28T11:00:07Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Forecast</caption><thead><tr>
 <th scope="col">Local date</th>
@@ -53,22 +53,22 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <th scope="col">Low</th>
 </tr></thead><tbody>
 <tr>
-<td>2026&#45;12-27</td>
-<td>48°F</td>
-<td>34°F</td>
-</tr>
-<tr>
 <td>2026&#45;12-28</td>
 <td>50°F</td>
-<td>42°F</td>
+<td>41°F</td>
 </tr>
 <tr>
 <td>2026&#45;12-29</td>
 <td>46°F</td>
 <td>38°F</td>
 </tr>
+<tr>
+<td>2026&#45;12-30</td>
+<td>41°F</td>
+<td>31°F</td>
+</tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://wttr.in/Toms+River+NJ?format=j1">wttr.in · Toms River</a> — published time unknown; retrieved 2026-12-28T05:00:08Z</li></ul>
+<ul class="sources"><li><a href="https://wttr.in/Toms+River+NJ?format=j1">wttr.in · Toms River</a> — published time unknown; retrieved 2026-12-28T11:00:07Z</li></ul>
 <h3>Makati</h3>
 <p class="meta"><a href="https://wttr.in/Makati+Philippines?m">Weather</a> · <a href="https://www.pagasa.dost.gov.ph/weather">PAGASA forecast</a></p>
 <div class="scoreboard" tabindex="0"><table>
@@ -80,12 +80,12 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 </tr></thead><tbody>
 <tr>
 <td>28°C</td>
-<td>Patchy light drizzle</td>
-<td>03:28 AM</td>
+<td>Clear</td>
+<td>10:58 AM</td>
 <td>provider time; timezone unspecified</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://wttr.in/Makati+Philippines?format=j1">wttr.in · Santa Cruz</a> — published time unknown; retrieved 2026-12-28T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://wttr.in/Makati+Philippines?format=j1">wttr.in · Malibay</a> — published time unknown; retrieved 2026-12-28T11:00:08Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Forecast</caption><thead><tr>
 <th scope="col">Local date</th>
@@ -105,116 +105,104 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <tr>
 <td>2026&#45;12-30</td>
 <td>31°C</td>
-<td>25°C</td>
+<td>26°C</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://wttr.in/Makati+Philippines?format=j1">wttr.in · Santa Cruz</a> — published time unknown; retrieved 2026-12-28T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://wttr.in/Makati+Philippines?format=j1">wttr.in · Malibay</a> — published time unknown; retrieved 2026-12-28T11:00:08Z</li></ul>
 </section>
 <section id="desk-2"><h2>📰 Top Stories</h2>
 <h3>Headlines</h3>
-<article><h4><a href="https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c">Wall Street looks back at 2026 and ahead to 2027</a></h4><p>In an earlier episode flagged by WSJ What’s News, the Take On the Week panel reviewed which stocks led the market or lagged the S&amp;P 500 and offered predictions for 2027.</p>
-<ul class="sources"><li><a href="https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c">WSJ What's News</a> — published time unknown; retrieved 2026-12-28T05:00:02Z</li><li><a href="https://www.wsj.com/podcasts/whats-news">WSJ What's News episode notes</a> — published 2026-12-27T11:00:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c">WSJ looks back at the year in stocks</a></h4><p>In its earlier episode notes, WSJ lists a piece on investing expectations and the U.S. economy alongside a podcast discussion of which stocks led the market and which lagged the S&amp;P 500.</p>
+<ul class="sources"><li><a href="https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c">WSJ What's News</a> — published time unknown; retrieved 2026-12-28T11:00:01Z</li><li><a href="https://www.wsj.com/podcasts/whats-news">WSJ What's News episode notes</a> — published 2026-12-27T11:00:00Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.morningbrew.com/stories/anticipation-of-big-releases-didnt-convert-to-correct-predictions">Big release predictions didn’t all pan out</a></h4><p>In an earlier year-end review, Morning Brew revisited predictions about Christopher Nolan’s Odyssey, Grand Theft Auto VI and the first Avengers movie in seven years.</p>
-<ul class="sources"><li><a href="https://www.morningbrew.com/stories/anticipation-of-big-releases-didnt-convert-to-correct-predictions">Morning Brew</a> — published 2026-12-27T06:01:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/what-do-markets-expect-from-the-fed-in-2027--o2QadWfbdh01lWZz6dMO">What do markets expect from the Fed in 2027?</a></h4><p>WSJ’s earlier episode notes point readers to a Fed expectations piece as its investing panel looks ahead to 2027.</p>
+<ul class="sources"><li><a href="https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/what-do-markets-expect-from-the-fed-in-2027--o2QadWfbdh01lWZz6dMO">WSJ What's News</a> — published time unknown; retrieved 2026-12-28T11:00:01Z</li><li><a href="https://www.wsj.com/podcasts/whats-news">WSJ What's News episode notes</a> — published 2026-12-27T11:00:00Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.morningbrew.com/stories/your-world-cup-prediction-came-true">One World Cup call held up. The other sports calls didn’t.</a></h4><p>Morning Brew’s earlier year-end review says its readers got a World Cup prediction right but missed on their other sports calls.</p>
-<ul class="sources"><li><a href="https://www.morningbrew.com/stories/your-world-cup-prediction-came-true">Morning Brew</a> — published 2026-12-27T06:01:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.newsnationnow.com/crime/sikh-temple-shooting-northern-california/">Six hospitalized after shooting at Sikh temple near Stockton</a></h4><p>NewsNation reports that hundreds of people were at the temple when gunfire broke out. The sheriff’s office said six people were hospitalized and one person was arrested.</p>
+<ul class="sources"><li><a href="https://www.newsnationnow.com/crime/sikh-temple-shooting-northern-california/">NewsNation</a> — published 2026-12-28T05:48:49Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.morningbrew.com/stories/you-didnt-see-these-big-business-moves-coming">The business moves readers didn’t see coming</a></h4><p>In an earlier year-end roundup, Morning Brew revisited the big business developments that caught readers by surprise.</p>
-<ul class="sources"><li><a href="https://www.morningbrew.com/stories/you-didnt-see-these-big-business-moves-coming">Morning Brew</a> — published 2026-12-27T06:01:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-sister-doubts-idaho-murders-doc/">Documentary revisits how Kohberger’s family reacted to his arrest</a></h4><p>In earlier coverage, NewsNation says a police corporal recalled Bryan Kohberger’s sister saying the family had debated whether he committed the killings.</p>
+<ul class="sources"><li><a href="https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-sister-doubts-idaho-murders-doc/">NewsNation</a> — published 2026-12-28T04:32:00Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-sister-doubts-idaho-murders-doc/">Documentary recounts Kohberger family’s doubts after arrest</a></h4><p>NewsNation reports that a Moscow police corporal recalls Kohberger’s sister saying the family debated whether he was responsible.</p>
-<ul class="sources"><li><a href="https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-sister-doubts-idaho-murders-doc/">NewsNation</a> — published 2026-12-28T04:32:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.csmonitor.com/World/2026/1228/south-korea-gambia-russia-britain">The Monitor’s weekly dispatch from around the world</a></h4><p>The Christian Science Monitor’s Dec. 28 roundup collects dispatches from its global correspondents and editors for the weekly print edition.</p>
+<ul class="sources"><li><a href="https://www.csmonitor.com/World/2026/1228/south-korea-gambia-russia-britain">The Christian Science Monitor</a> — published 2026-12-28T09:45:10Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsnationnow.com/health/wolverine-stack-bpc-157-tb-500-study/">Does the Wolverine peptide stack speed healing?</a></h4><p>NewsNation reports that research raises doubts about whether combining the two peptides delivers the faster healing the stack promises.</p>
-<ul class="sources"><li><a href="https://www.newsnationnow.com/health/wolverine-stack-bpc-157-tb-500-study/">NewsNation</a> — published 2026-12-28T01:13:37Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/">Trump says U.S. destroyed a naval shipyard in Havana</a></h4><p>The Hill reports that Trump said the military destroyed a facility and naval shipyard at the Port of Havana. The reported strike would sharply escalate a pressure campaign that began with an energy blockade earlier this year.</p>
+<ul class="sources"><li><a href="https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/">The Hill</a> — published 2026-12-28T10:00:38Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsnationnow.com/politics/trump-refuses-ai-chip-export-bill-china/">Trump reverses course on bipartisan chip export bill</a></h4><p>In earlier coverage, NewsNation reported that Trump refused to sign the AI chip export bill as White House warnings raised concerns about China and Taiwan.</p>
-<ul class="sources"><li><a href="https://www.newsnationnow.com/politics/trump-refuses-ai-chip-export-bill-china/">NewsNation</a> — published 2026-12-27T22:00:32Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/">Leavitt said Americans did not want a prolonged military campaign</a></h4><p>Before Trump announced the strike, former White House press secretary Karoline Leavitt told The Hill she believed he understood Americans’ reluctance to see a drawn-out campaign.</p>
+<ul class="sources"><li><a href="https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/">The Hill</a> — published 2026-12-28T03:56:40Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/">Leavitt says Trump knows Americans don’t want a long campaign</a></h4><p>The Hill reports that former White House press secretary Karoline Leavitt said Trump understands the public’s reluctance to see a prolonged military campaign, amid concern about a possible U.S. attack on Cuba.</p>
-<ul class="sources"><li><a href="https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/">The Hill</a> — published 2026-12-28T03:56:40Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/">Sanders renews push for federal AI safeguards</a></h4><p>In earlier coverage, The Hill reports that Sen. Bernie Sanders urged Congress to act immediately on AI safeguards.</p>
+<ul class="sources"><li><a href="https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/">The Hill</a> — published 2026-12-28T02:43:24Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/">Sanders presses Congress to act now on AI safeguards</a></h4><p>The Hill reports that Sen. Bernie Sanders renewed his call for immediate federal AI regulation and urged lawmakers not to wait.</p>
-<ul class="sources"><li><a href="https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/">The Hill</a> — published 2026-12-28T02:43:24Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://reason.com/2026/12/28/brickbat-der-kommissar/">California lawmakers weigh broader oversight of advanced technology</a></h4><p>Reason says California lawmakers are considering legislation that would give the state more say over how advanced technology is developed and how its safety is managed.</p>
+<ul class="sources"><li><a href="https://reason.com/2026/12/28/brickbat-der-kommissar/">Reason</a> — published 2026-12-28T09:00:15Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/">Díaz-Canel says a U.S. attack on Cuba would be unjustified</a></h4><p>The Hill reports that Cuban President Miguel Díaz-Canel said a possible U.S. strike would have no legal basis and maintained that Cuba poses no threat to the United States.</p>
-<ul class="sources"><li><a href="https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/">The Hill</a> — published 2026-12-28T00:26:05Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://reason.com/volokh/2026/12/27/what-ai-can-now-do-in-law-the-example-of-case-summaries/">Putting AI to the test on Supreme Court case summaries</a></h4><p>In an earlier Reason essay, the author describes asking Claude Opus 5.6 to read Supreme Court case materials and turn them into video summaries.</p>
+<ul class="sources"><li><a href="https://reason.com/volokh/2026/12/27/what-ai-can-now-do-in-law-the-example-of-case-summaries/">Reason</a> — published 2026-12-27T18:43:03Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://reason.com/volokh/2026/12/27/what-ai-can-now-do-in-law-the-example-of-case-summaries/">A test of AI’s ability to explain Supreme Court cases</a></h4><p>In an earlier Reason piece, the author describes asking Claude to make case-summary videos, a test of whether it could digest legal records and explain the cases on screen.</p>
-<ul class="sources"><li><a href="https://reason.com/volokh/2026/12/27/what-ai-can-now-do-in-law-the-example-of-case-summaries/">Reason</a> — published 2026-12-27T18:43:03Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.newsweek.com/trump-strike-cuba-congress-law-12879562">Democratic lawmakers question Trump’s authority to strike Cuba</a></h4><p>Newsweek reports that Democratic lawmakers questioned the legality of the operation. Trump described it as a strike on what he said was Cuba’s offensive drone and missile program.</p>
+<ul class="sources"><li><a href="https://www.newsweek.com/trump-strike-cuba-congress-law-12879562">Newsweek</a> — published 2026-12-28T10:53:20Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://reason.com/2026/12/27/5-unexpected-ways-nationalism-made-your-life-worse-this-year/">From drones to cars, Reason takes stock of U.S. import restrictions</a></h4><p>In an earlier commentary, Reason argued that restrictions on foreign-made drones and connected vehicles show how national-security policy can limit consumer choices.</p>
-<ul class="sources"><li><a href="https://reason.com/2026/12/27/5-unexpected-ways-nationalism-made-your-life-worse-this-year/">Reason</a> — published 2026-12-27T12:00:44Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550">Inflation cools slightly, but Fed officials see rate hikes in 2027</a></h4><p>Newsweek reports that annual PCE inflation eased to 3.8% in November, still well above the Fed’s 2% target. The outlet says Fed officials have indicated they expect two or three rate increases in 2027.</p>
+<ul class="sources"><li><a href="https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550">Newsweek</a> — published 2026-12-28T10:49:55Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsweek.com/megaspeed-faces-criminal-charges-in-nvidia-chip-scandal-12878794">Singapore charges Megaspeed in Nvidia chip case</a></h4><p>Newsweek reports that Megaspeed faces two charges under Singapore’s criminal-proceeds law over an alleged transfer of 576 servers containing Nvidia chips. The company is due back in court Feb. 22.</p>
-<ul class="sources"><li><a href="https://www.newsweek.com/megaspeed-faces-criminal-charges-in-nvidia-chip-scandal-12878794">Newsweek</a> — published 2026-12-28T04:18:13Z; retrieved 2026-12-28T05:00:02Z</li></ul>
-</article>
-<article><h4><a href="https://www.newsweek.com/6-hospitalized-after-shooting-at-california-sikh-temple-one-arrested-12878965">Six hospitalized after shooting at California Sikh temple</a></h4><p>Newsweek reports that authorities detained one person after Sunday’s shooting at a Sikh temple in French Camp. Authorities had not released a motive.</p>
-<ul class="sources"><li><a href="https://www.newsweek.com/6-hospitalized-after-shooting-at-california-sikh-temple-one-arrested-12878965">Newsweek</a> — published 2026-12-28T04:00:34Z; retrieved 2026-12-28T05:00:02Z</li></ul>
-</article>
-<article><h4><a href="https://www.newsweek.com/sports/nfl/the-chiefs-ended-an-impressive-christian-mccaffrey-streak-in-49ers-loss-12878932">Chiefs hold 49ers to 37 rushing yards in 20–9 win</a></h4><p>Newsweek reports that Kansas City snapped a Christian McCaffrey streak that had lasted throughout his time in San Francisco and handed the 49ers their second loss of the season.</p>
-<ul class="sources"><li><a href="https://www.newsweek.com/sports/nfl/the-chiefs-ended-an-impressive-christian-mccaffrey-streak-in-49ers-loss-12878932">Newsweek</a> — published 2026-12-28T03:37:14Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.newsweek.com/court-block-trump-border-wall-construction-tribal-land-12879420">Appeals court temporarily blocks some border wall work on tribal land</a></h4><p>Newsweek reports that a divided D.C. Circuit panel barred federal officials from crossing or occupying specified Tohono O’odham Nation lands in Arizona while it considers a request for a longer injunction.</p>
+<ul class="sources"><li><a href="https://www.newsweek.com/court-block-trump-border-wall-construction-tribal-land-12879420">Newsweek</a> — published 2026-12-28T10:25:02Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
 <h3>Philippines</h3>
-<article><h4><a href="https://www.philstar.com/headlines/2026/12/28/2579602/fireworks-injuries-rise-36-despite-holiday-safety-warnings">Philippine fireworks injuries rise 36%</a></h4><p>Philstar reports that the Department of Health has recorded 150 fireworks injuries since holiday monitoring began Dec. 21. Children ages 10 to 14 were the most affected.</p>
-<ul class="sources"><li><a href="https://www.philstar.com/headlines/2026/12/28/2579602/fireworks-injuries-rise-36-despite-holiday-safety-warnings">Philstar</a> — published 2026-12-28T04:27:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.philstar.com/business/2026/12/28/2579631/motorists-face-higher-fuel-prices-last-days-2026">Philippine gasoline and diesel prices rise in final adjustment of 2026</a></h4><p>Philstar reports that gasoline and diesel are set to rise after last week’s price cuts. Kerosene is set to get cheaper again.</p>
+<ul class="sources"><li><a href="https://www.philstar.com/business/2026/12/28/2579631/motorists-face-higher-fuel-prices-last-days-2026">Philstar</a> — published 2026-12-28T10:24:00Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.philstar.com/headlines/2026/12/28/2579597/phivolcs-records-minor-strombolian-activity-mayon-alert-level-2-stays">Mayon sends up small lava bursts; Alert Level 2 stays</a></h4><p>Philstar reports that state volcanologists recorded brief bursts of lava at Mayon’s crater early Monday. The alert level remained unchanged.</p>
-<ul class="sources"><li><a href="https://www.philstar.com/headlines/2026/12/28/2579597/phivolcs-records-minor-strombolian-activity-mayon-alert-level-2-stays">Philstar</a> — published 2026-12-28T03:11:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.philstar.com/headlines/2026/12/28/2579626/vloggers-face-nbi-probe-over-claims-about-marcos-health">Philippine investigators to summon six vloggers over Marcos health claims</a></h4><p>Philstar reports that the National Bureau of Investigation plans to summon six vloggers over their alleged role in spreading false claims about President Ferdinand Marcos Jr.’s health.</p>
+<ul class="sources"><li><a href="https://www.philstar.com/headlines/2026/12/28/2579626/vloggers-face-nbi-probe-over-claims-about-marcos-health">Philstar</a> — published 2026-12-28T10:05:00Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.philstar.com/weather/2026/12/28/2579594/generally-fair-weather-expected-new-year-celebrations">PAGASA expects generally fair weather for New Year celebrations</a></h4><p>Philstar reports that PAGASA’s outlook calls for generally fair weather for New Year celebrations.</p>
-<ul class="sources"><li><a href="https://www.philstar.com/weather/2026/12/28/2579594/generally-fair-weather-expected-new-year-celebrations">Philstar</a> — published 2026-12-28T01:44:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.philstar.com/headlines/2026/12/28/2579622/gawad-kalinga-founder-tony-meloto-granted-p1-m-bail">Court grants Gawad Kalinga founder Tony Meloto ₱1 million bail</a></h4><p>Philstar reports that a Malolos court reversed its earlier decision denying bail to Meloto, who faces two counts of qualified trafficking in persons.</p>
+<ul class="sources"><li><a href="https://www.philstar.com/headlines/2026/12/28/2579622/gawad-kalinga-founder-tony-meloto-granted-p1-m-bail">Philstar</a> — published 2026-12-28T09:25:00Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.rappler.com/business/can-senator-run-private-camille-villar-vista-land-malls-case/">Camille Villar case raises questions about senators’ business roles</a></h4><p>Rappler examines how far a senator can go in running a private business while holding public office, using Camille Villar’s case to explain the issue.</p>
-<ul class="sources"><li><a href="https://www.rappler.com/business/can-senator-run-private-camille-villar-vista-land-malls-case/">Rappler</a> — published 2026-12-28T04:14:43Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://www.rappler.com/business/airasia-pilots-vote-strike-over-planned-retrenchment/">AirAsia Philippines pilots vote to authorize a strike</a></h4><p>Rappler reports that the pilots’ union voted in favor of a strike over planned layoffs amid accusations of union busting. The vote does not mean a strike has begun.</p>
+<ul class="sources"><li><a href="https://www.rappler.com/business/airasia-pilots-vote-strike-over-planned-retrenchment/">Rappler</a> — published 2026-12-28T10:31:41Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.rappler.com/business/villar-vista-land-debt-corporate-note-extension/">Vista Land gets last-minute extension on ₱8.2 billion debt</a></h4><p>Rappler reports that the Villar company secured an extension after separately missing a ₱3.17 billion bond deadline and paying that obligation on the final day of its grace period.</p>
-<ul class="sources"><li><a href="https://www.rappler.com/business/villar-vista-land-debt-corporate-note-extension/">Rappler</a> — published 2026-12-28T02:49:29Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://www.rappler.com/philippines/dfa-urges-russia-withdraw-filipinos-military-front-lines/">Philippines urges Russia to pull Filipinos from the front lines</a></h4><p>Rappler reports that Manila made the request amid allegations that Filipinos were recruited into Russia’s military. The Philippine foreign affairs department says Russian officials are reviewing cases and checking some names.</p>
+<ul class="sources"><li><a href="https://www.rappler.com/philippines/dfa-urges-russia-withdraw-filipinos-military-front-lines/">Rappler</a> — published 2026-12-28T10:01:34Z; retrieved 2026-12-28T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.rappler.com/newsbreak/fact-check/reports-ferdinand-marcos-jr-suffering-stroke-not-true/">Malacañang denies reports that Marcos suffered a stroke</a></h4><p>Rappler reports that the palace denied the claim. Speculation about President Ferdinand Marcos Jr.’s health spread after he missed the armed forces’ Dec. 21 anniversary celebration.</p>
-<ul class="sources"><li><a href="https://www.rappler.com/newsbreak/fact-check/reports-ferdinand-marcos-jr-suffering-stroke-not-true/">Rappler</a> — published 2026-12-28T02:48:36Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://www.abs-cbn.com/news/world/2026/12/28/the-united-states-history-of-intervening-in-latin-america-1755">A look back at U.S. military interventions in Latin America</a></h4><p>ABS-CBN surveys major U.S. military interventions in Latin America since the Cold War.</p>
+<ul class="sources"><li><a href="https://www.abs-cbn.com/news/world/2026/12/28/the-united-states-history-of-intervening-in-latin-america-1755">ABS-CBN</a> — published 2026-12-28T09:55:55Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.abs-cbn.com/news/regions/2026/12/28/20-year-old-dies-after-drowning-at-calapan-beach-1230">Man, 20, drowns at Calapan beach</a></h4><p>ABS-CBN reports that a 20-year-old man drowned while swimming Saturday at Shokoy Beach in Oriental Mindoro, according to the Philippine Coast Guard.</p>
-<ul class="sources"><li><a href="https://www.abs-cbn.com/news/regions/2026/12/28/20-year-old-dies-after-drowning-at-calapan-beach-1230">ABS-CBN</a> — published 2026-12-28T04:30:34Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.abs-cbn.com/news/nation/2026/12/28/flood-control-88-ongoing-cases-p12-3b-funds-for-recovery-ombudsman-1743">Ombudsman counts 88 active flood-control cases</a></h4><p>ABS-CBN reports that the Philippine Ombudsman has 88 active cases tied to the flood-control controversy and has identified ₱12.3 billion for recovery. That is not the amount already recovered.</p>
+<ul class="sources"><li><a href="https://www.abs-cbn.com/news/nation/2026/12/28/flood-control-88-ongoing-cases-p12-3b-funds-for-recovery-ombudsman-1743">ABS-CBN</a> — published 2026-12-28T09:43:39Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.abs-cbn.com/news/business/2026/12/28/ncrpo-seizes-p2-1m-in-illegal-firecrackers-to-deploy-16-000-police-for-new-year-1224">Metro Manila police seize ₱2.1 million in illegal firecrackers</a></h4><p>ABS-CBN reports that police seized the firecrackers from Dec. 16 through 28 and plan to deploy 16,000 officers for New Year celebrations.</p>
-<ul class="sources"><li><a href="https://www.abs-cbn.com/news/business/2026/12/28/ncrpo-seizes-p2-1m-in-illegal-firecrackers-to-deploy-16-000-police-for-new-year-1224">ABS-CBN</a> — published 2026-12-28T04:24:27Z; retrieved 2026-12-28T05:00:02Z</li></ul>
-</article>
-<article><h4><a href="https://www.abs-cbn.com/news/world/2026/12/28/canada-fm-calls-on-us-and-cuba-to-respect-sovereignty-1221">Canada urges U.S. and Cuba to respect sovereignty</a></h4><p>ABS-CBN reports that Canadian Foreign Minister Anita Anand called on both countries to respect international law amid reports of a possible U.S. attack on Cuba.</p>
-<ul class="sources"><li><a href="https://www.abs-cbn.com/news/world/2026/12/28/canada-fm-calls-on-us-and-cuba-to-respect-sovereignty-1221">ABS-CBN</a> — published 2026-12-28T04:21:28Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.abs-cbn.com/news/business/2026/12/28/peso-hits-new-record-low-of-p64-3-vs-dollar-1736">Philippine peso closes at a record low of 64.30 per U.S. dollar</a></h4><p>ABS-CBN reports that the peso closed Monday at a record low of ₱64.30 per dollar.</p>
+<ul class="sources"><li><a href="https://www.abs-cbn.com/news/business/2026/12/28/peso-hits-new-record-low-of-p64-3-vs-dollar-1736">ABS-CBN</a> — published 2026-12-28T09:36:14Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
 <h3>AI &amp; Tech Desk</h3>
-<article><h4><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/">On Hacker News: How writing leads to thinking</a></h4><p>A Hacker News listing points to an essay about how writing can lead to thinking.</p>
-<ul class="sources"><li><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/">Hacker News</a> — published time unknown; retrieved 2026-12-28T05:00:10Z</li><li><a href="https://news.ycombinator.com/item?id=51081074">Hacker News discussion</a> — published 2026-12-28T02:59:06Z; retrieved 2026-12-28T05:00:10Z</li></ul>
+<article><h4><a href="https://news.ycombinator.com/item?id=51083345">I’m Exhausted</a></h4><p>Hacker News lists a discussion titled I’m Exhausted.</p>
+<ul class="sources"><li><a href="https://news.ycombinator.com/item?id=51083345">Hacker News</a> — published time unknown; retrieved 2026-12-28T11:00:09Z</li><li><a href="https://news.ycombinator.com/item?id=51083345">Hacker News discussion</a> — published 2026-12-28T07:38:47Z; retrieved 2026-12-28T11:00:09Z</li></ul>
 </article>
-<article><h4><a href="https://axxzywastaken.github.io/aurora-feed/">Hacker News listing claims up to 2.8× battery life for M4 Max on Linux</a></h4><p>A Hacker News listing claims up to 2.8 times the battery life for an M4 Max running Linux.</p>
-<ul class="sources"><li><a href="https://axxzywastaken.github.io/aurora-feed/">Hacker News</a> — published time unknown; retrieved 2026-12-28T05:00:10Z</li><li><a href="https://news.ycombinator.com/item?id=51080048">Hacker News discussion</a> — published 2026-12-28T00:56:44Z; retrieved 2026-12-28T05:00:10Z</li></ul>
+<article><h4><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/">From the earlier Hacker News feed: Writing Leads to Thinking</a></h4><p>An earlier Hacker News listing linked to a piece titled Writing Leads to Thinking.</p>
+<ul class="sources"><li><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/">Hacker News</a> — published time unknown; retrieved 2026-12-28T11:00:09Z</li><li><a href="https://news.ycombinator.com/item?id=51081074">Hacker News discussion</a> — published 2026-12-28T02:59:06Z; retrieved 2026-12-28T11:00:09Z</li></ul>
 </article>
-<article><h4><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">From an earlier Hacker News listing: Pulling up the ladder</a></h4><p>An earlier Hacker News listing points to a piece framed around pulling up the ladder and locking down the future.</p>
-<ul class="sources"><li><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Hacker News</a> — published time unknown; retrieved 2026-12-28T05:00:10Z</li><li><a href="https://news.ycombinator.com/item?id=51074546">Hacker News discussion</a> — published 2026-12-27T15:02:38Z; retrieved 2026-12-28T05:00:10Z</li></ul>
+<article><h4><a href="https://axxzywastaken.github.io/aurora-feed/">Earlier Hacker News listing claims up to 2.8× battery life on an M4 Max running Linux</a></h4><p>An earlier Hacker News listing claims up to 2.8 times the battery life on an M4 Max running Linux.</p>
+<ul class="sources"><li><a href="https://axxzywastaken.github.io/aurora-feed/">Hacker News</a> — published time unknown; retrieved 2026-12-28T11:00:09Z</li><li><a href="https://news.ycombinator.com/item?id=51080048">Hacker News discussion</a> — published 2026-12-28T00:56:44Z; retrieved 2026-12-28T11:00:09Z</li></ul>
 </article>
 </section>
 <section id="desk-3"><h2>📈 Business &amp; Markets</h2>
 <h3>Business Newswire</h3>
-<article><h4><a href="https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3">After a $2.5 million property sale, how do you replace the rent?</a></h4><p>A MarketWatch reader asks how to replace $150,000 a year in rental income after selling a property. The reader says Social Security is now their only income.</p>
-<ul class="sources"><li><a href="https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3">MarketWatch</a> — published 2026-12-28T01:02:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8">Jonathan Scott shows off the Christmas decor at his and Zooey Deschanel’s L.A. home</a></h4><p>MarketWatch reports that the Property Brothers star gave a look at the holiday decorations in the Los Angeles home he shares with Zooey Deschanel.</p>
+<ul class="sources"><li><a href="https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8">MarketWatch</a> — published 2026-12-28T10:02:00Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053">Could rogue AI agents drain a bank account?</a></h4><p>MarketWatch examines the question after the National Security Agency warned that AI’s ability to improve itself could outpace current security defenses.</p>
-<ul class="sources"><li><a href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053">MarketWatch</a> — published 2026-12-28T00:30:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b">James Taylor shares what he thinks sparked his house fire</a></h4><p>MarketWatch reports that Taylor has offered his view of what started the fire that destroyed his longtime Massachusetts home earlier this month. The account reflects Taylor’s belief, not a confirmed cause.</p>
+<ul class="sources"><li><a href="https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b">MarketWatch</a> — published 2026-12-28T09:58:00Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8">Could buying an SUV undo a car insurance rate lock?</a></h4><p>A MarketWatch reader who pays $1,700 for car insurance asks what to do if switching to an SUV breaks a longstanding rate lock and doubles the bill.</p>
-<ul class="sources"><li><a href="https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8">MarketWatch</a> — published 2026-12-28T00:15:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.forbes.com/sites/daphneewingchow/2026/12/28/somali-food-could-be-the-next-big-global-culinary-trend/">Somali cooking finds a wider audience</a></h4><p>Forbes tracks Somali cuisine’s growing visibility in fine dining, fusion cooking, social media and supermarkets.</p>
+<ul class="sources"><li><a href="https://www.forbes.com/sites/daphneewingchow/2026/12/28/somali-food-could-be-the-next-big-global-culinary-trend/">Forbes</a> — published 2026-12-28T09:24:39Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.forbes.com/sites/timlammers/2026/12/27/why-harry-potter-tv-series-professor-mcgonagall-looks-so-familiar/">Janet McTeer takes on Professor McGonagall</a></h4><p>Forbes looks at why viewers may recognize Janet McTeer, who plays Professor Minerva McGonagall in the Harry Potter television series.</p>
-<ul class="sources"><li><a href="https://www.forbes.com/sites/timlammers/2026/12/27/why-harry-potter-tv-series-professor-mcgonagall-looks-so-familiar/">Forbes</a> — published 2026-12-28T03:59:21Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.forbes.com/sites/jeffbenjamin/2026/12/28/10-underrated-k-pop-songs-that-could-be-next-reverse-run-hit/">An old K-pop single finds a new audience</a></h4><p>Forbes says BESTie’s 2013 single Love Options became a belated hit 13 years later and rounds up other older K-pop tracks that could get a second look.</p>
+<ul class="sources"><li><a href="https://www.forbes.com/sites/jeffbenjamin/2026/12/28/10-underrated-k-pop-songs-that-could-be-next-reverse-run-hit/">Forbes</a> — published 2026-12-28T07:30:56Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.forbes.com/sites/jefffedotin/2026/12/27/chiefs-end-fourth-quarter-doldrums-during-momentous-win-vs-49ers/">Chiefs finally put points on the board in the fourth</a></h4><p>Forbes reports that Kansas City snapped a two-game fourth-quarter scoring drought against San Francisco. The Chiefs had been outscored 48–0 in the fourth quarter across their five losses.</p>
-<ul class="sources"><li><a href="https://www.forbes.com/sites/jefffedotin/2026/12/27/chiefs-end-fourth-quarter-doldrums-during-momentous-win-vs-49ers/">Forbes</a> — published 2026-12-28T01:40:40Z; retrieved 2026-12-28T05:00:02Z</li></ul>
-</article>
-<article><h4><a href="https://www.forbes.com/sites/jacquelinejevtich/2026/12/27/how-hbos-harry-potter-series-informed-hellofreshs-menu-strategy/">HelloFresh times its Harry Potter meal kits to HBO episodes</a></h4><p>Forbes reports that HelloFresh is rolling out an eight-week campaign in 12 markets, timing meal kits to HBO’s episode schedule to draw subscribers and encourage repeat orders.</p>
-<ul class="sources"><li><a href="https://www.forbes.com/sites/jacquelinejevtich/2026/12/27/how-hbos-harry-potter-series-informed-hellofreshs-menu-strategy/">Forbes</a> — published 2026-12-28T01:16:00Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://www.forbes.com/sites/joshshepardson/2026/12/28/nfl-week-16-monday-night-football-best-player-props-lions-vs-giants/">Giants–Lions preview focuses on rushing and receiving props</a></h4><p>Forbes previews Monday night’s game from a betting angle, focusing on Giants player props for rushing and receiving.</p>
+<ul class="sources"><li><a href="https://www.forbes.com/sites/joshshepardson/2026/12/28/nfl-week-16-monday-night-football-best-player-props-lions-vs-giants/">Forbes</a> — published 2026-12-28T07:08:39Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
 <h3>Federal Funds Rate</h3>
 <div class="scoreboard" tabindex="0"><table>
@@ -229,7 +217,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>4&#46;0–4.25%</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://markets.newyorkfed.org/api/rates/unsecured/effr/last/5.json">New York Fed</a> — published time unknown; retrieved 2026-12-28T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://markets.newyorkfed.org/api/rates/unsecured/effr/last/5.json">New York Fed</a> — published time unknown; retrieved 2026-12-28T11:00:08Z</li></ul>
 <h3>Treasury Rates</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Treasury yields · 2026-12-24</caption><thead><tr>
@@ -253,7 +241,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>&#43;1.00 bp</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612">U.S. Treasury daily yield curve</a> — published time unknown; retrieved 2026-12-28T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612">U.S. Treasury daily yield curve</a> — published time unknown; retrieved 2026-12-28T11:00:08Z</li></ul>
 <h3>Forex</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>ECB reference rates via Frankfurter</caption><thead><tr>
@@ -285,7 +273,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>2026&#45;12-24</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api.frankfurter.dev/v1/2025-12-29..2026-12-28?base=USD&amp;symbols=EUR,PHP,CNY">ECB reference rates via Frankfurter</a> — published time unknown; retrieved 2026-12-28T05:00:10Z</li></ul>
+<ul class="sources"><li><a href="https://api.frankfurter.dev/v1/2025-12-29..2026-12-28?base=USD&amp;symbols=EUR,PHP,CNY">ECB reference rates via Frankfurter</a> — published time unknown; retrieved 2026-12-28T11:00:09Z</li></ul>
 <h3>Commodities &amp; Crypto</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Kraken · completed UTC daily candles</caption><thead><tr>
@@ -317,7 +305,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>2026&#45;12-27</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=XBTUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2026-12-28T05:00:11Z</li><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=ETHUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2026-12-28T05:00:11Z</li><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=SOLUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2026-12-28T05:00:11Z</li></ul>
+<ul class="sources"><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=XBTUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2026-12-28T11:00:09Z</li><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=ETHUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2026-12-28T11:00:09Z</li><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=SOLUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2026-12-28T11:00:10Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>U.S. EIA · spot prices &#40;not futures&#41;</caption><thead><tr>
 <th scope="col">Instrument</th>
@@ -334,7 +322,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>2026&#45;12-22</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://www.eia.gov/dnav/pet/hist/RWTCD.htm">U.S. EIA · spot prices &#40;not futures&#41;</a> — published time unknown; retrieved 2026-12-28T05:00:11Z</li></ul>
+<ul class="sources"><li><a href="https://www.eia.gov/dnav/pet/hist/RWTCD.htm">U.S. EIA · spot prices &#40;not futures&#41;</a> — published time unknown; retrieved 2026-12-28T11:00:10Z</li></ul>
 <h3>Mortgage &amp; Gas</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Regular gasoline · averages</caption><thead><tr>
@@ -344,54 +332,54 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 </tr></thead><tbody>
 <tr>
 <td>U.S.</td>
-<td>$3.3413</td>
-<td>2026&#45;12-27</td>
+<td>$3.3348</td>
+<td>2026&#45;12-28</td>
 </tr>
 <tr>
 <td>New Jersey</td>
-<td>$3.3911</td>
-<td>2026&#45;12-27</td>
+<td>$3.3862</td>
+<td>2026&#45;12-28</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://gasprices.aaa.com/?state=NJ">AAA Fuel Prices</a> — published time unknown; retrieved 2026-12-28T05:00:10Z</li></ul>
+<ul class="sources"><li><a href="https://gasprices.aaa.com/?state=NJ">AAA Fuel Prices</a> — published time unknown; retrieved 2026-12-28T11:00:09Z</li></ul>
 </section>
 <section id="desk-4"><h2>🏟️ Sports — Newswire &amp; Scoreboard</h2>
 <h3>Sports Newswire</h3>
-<article><h4><a href="https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-hyperextends-knee-vs-timberwolves-plays-through-wild-warriors-rally-sparked-by-yaxel-lendeborg-044853526.html">Curry needs MRI after hurting knee in Warriors’ 105–104 win</a></h4><p>Yahoo Sports reports that Stephen Curry returned to finish the win over Minnesota after hyperextending his right knee. Coach Steve Kerr said Curry will get an MRI and won’t travel to Phoenix for Monday’s game.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-hyperextends-knee-vs-timberwolves-plays-through-wild-warriors-rally-sparked-by-yaxel-lendeborg-044853526.html">Yahoo Sports NBA</a> — published 2026-12-28T04:35:20Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nba/articles/heard-em-updates-gary-trent-070502873.html">Why Gary Trent Jr. could sign with Portland without clearing waivers</a></h4><p>Yahoo Sports, citing Marc Stein’s reporting, says the NBA let Trent bypass waivers under a special condition tied to Milwaukee’s salary-cap sanctions.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nba/articles/heard-em-updates-gary-trent-070502873.html">Yahoo Sports NBA</a> — published 2026-12-28T07:05:02Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/nba/articles/cavs-react-jarrett-allen-playing-043104154.html">Jarrett Allen plays in Chuck Taylors, to the Cavs’ dismay</a></h4><p>Yahoo Sports carries the Cavaliers’ reaction to center Jarrett Allen taking the court in Chuck Taylors. His teammates weren’t looking for an encore.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nba/articles/cavs-react-jarrett-allen-playing-043104154.html">Yahoo Sports NBA</a> — published 2026-12-28T04:31:04Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nba/articles/austin-reaves-drops-40-reminiscent-065529016.html">Austin Reaves scores 40 as Lakers beat Grizzlies</a></h4><p>Yahoo Sports reports that Reaves shook off an illness to put up 40 points and nine assists in the Lakers’ 110–98 win over Memphis.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nba/articles/austin-reaves-drops-40-reminiscent-065529016.html">Yahoo Sports NBA</a> — published 2026-12-28T06:55:29Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/mens-college-basketball/articles/four-undefeated-teams-remain-college-035145014.html">Only four unbeaten teams remain in men’s college basketball</a></h4><p>Yahoo Sports reports that No. 1 Illinois joined the growing list of teams with a loss and looks at which of the four remaining unbeatens might last the longest.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/mens-college-basketball/articles/four-undefeated-teams-remain-college-035145014.html">Yahoo Sports NCAAB</a> — published 2026-12-28T03:51:45Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/womens-college-basketball/articles/where-watch-kentucky-wbb-vs-103102869.html">Unbeaten Kentucky women face Kent State</a></h4><p>Yahoo Sports says Kentucky takes a 13–0 record into Monday’s matchup with Kent State. The game streams on SEC Network+ through ESPN’s services.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/womens-college-basketball/articles/where-watch-kentucky-wbb-vs-103102869.html">Yahoo Sports NCAAB</a> — published 2026-12-28T10:31:02Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/mens-college-basketball/articles/watch-arizona-men-basketball-finishes-010000747.html">Arizona wraps up nonconference play against Incarnate Word</a></h4><p>Yahoo Sports previews Monday’s home game, Arizona’s last before Big 12 play. The Wildcats are 11–2 in nonconference games and 6–0 at home.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/mens-college-basketball/articles/watch-arizona-men-basketball-finishes-010000747.html">Yahoo Sports NCAAB</a> — published 2026-12-28T01:00:00Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/mens-college-basketball/articles/win-over-southern-illinois-asus-100902520.html">Arizona State puts unbeaten home record on the line</a></h4><p>Yahoo Sports reports that the Sun Devils are 9–0 at home heading into their final nonconference game against Southern Illinois.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/mens-college-basketball/articles/win-over-southern-illinois-asus-100902520.html">Yahoo Sports NCAAB</a> — published 2026-12-28T10:09:02Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-bills-clinch-190000323.html">Bills beat Denver but can’t clinch AFC’s top seed yet</a></h4><p>Yahoo Sports reports that Buffalo beat Denver 24–20, but Jacksonville’s Sunday night win kept the Bills from clinching home-field advantage throughout the AFC playoffs in Week 16.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-bills-clinch-190000323.html">Yahoo Sports NFL</a> — published 2026-12-28T04:48:08Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nfl/articles/9-winners-losers-patriots-loss-100000563.html">Jets blank Patriots 34–0</a></h4><p>Yahoo Sports reports that New England fell to 8–7 but remains in the AFC playoff picture. Linebacker Christian Elliss led the Patriots with 10 tackles before leaving with a head injury.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nfl/articles/9-winners-losers-patriots-loss-100000563.html">Yahoo Sports NFL</a> — published 2026-12-28T10:00:00Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/nfl/articles/sunday-night-football-jaguars-hold-044438750.html">Jaguars hold off Dallas 30–24 to reach 11–4</a></h4><p>Yahoo Sports reports that Antonio Johnson broke up Dak Prescott’s end-zone throw with 55 seconds left. Dallas dropped to 5–10 after its fourth straight loss.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nfl/articles/sunday-night-football-jaguars-hold-044438750.html">Yahoo Sports NFL</a> — published 2026-12-28T04:44:38Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nfl/articles/cardinals-2027-first-round-pick-100000550.html">Cardinals turn to roster evaluation as draft order takes shape</a></h4><p>Yahoo Sports tracks Arizona’s 2027 first-round draft position and says the Cardinals are using the closing stretch to evaluate players with 13 starters on injured reserve.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nfl/articles/cardinals-2027-first-round-pick-100000550.html">Yahoo Sports NFL</a> — published 2026-12-28T10:00:00Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/betting/articles/virginia-tech-vs-army-watch-044534891.html">Army’s ground game awaits Virginia Tech in Military Bowl</a></h4><p>Yahoo Sports previews the matchup in Annapolis: Army averages more than 309 rushing yards per game, and Virginia Tech will be without defensive tackle Kemari Copeland after he opted out.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/betting/articles/virginia-tech-vs-army-watch-044534891.html">Yahoo Sports NCAAF</a> — published 2026-12-28T04:45:34Z; retrieved 2026-12-28T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/college-football/articles/east-carolina-coach-harrell-elements-104600210.html">East Carolina adjusts after its starting quarterback opts out of bowl</a></h4><p>Yahoo Sports reports that East Carolina’s starting quarterback chose the transfer portal during Birmingham Bowl preparations, leaving coach Blake Harrell to adjust after changes to his staff.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/college-football/articles/east-carolina-coach-harrell-elements-104600210.html">Yahoo Sports NCAAF</a> — published 2026-12-28T10:46:00Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/mlb/articles/2027-south-side-sox-prospect-020112781.html">Eric Segura takes No. 27 in White Sox fan prospect poll</a></h4><p>Yahoo Sports carries the South Side Sox poll results and the next round of voting, which adds young shortstop Yordani Soto to the ballot.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/mlb/articles/2027-south-side-sox-prospect-020112781.html">Yahoo Sports MLB</a> — published 2026-12-28T02:01:12Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/mlb/articles/yankees-news-imagining-moves-lockout-050000127.html">Yankees trade talk bubbles up during the lockout</a></h4><p>Yahoo Sports rounds up reports of interest in Anthony Volpe, Ryan Weathers, Will Warren and Jasson Domínguez. A proposed deal involving Baltimore’s Blaze Alexander is speculation, not a reported trade.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/mlb/articles/yankees-news-imagining-moves-lockout-050000127.html">Yahoo Sports MLB</a> — published 2026-12-28T05:00:00Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/nhl/articles/recap-avalanche-clipped-ducks-4-042500366.html">Ducks hand Avalanche their first loss to a Pacific team</a></h4><p>Yahoo Sports reports that Anaheim beat Colorado 4–3, ending the Avalanche’s unbeaten run against Pacific Division opponents this season.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nhl/articles/recap-avalanche-clipped-ducks-4-042500366.html">Yahoo Sports NHL</a> — published 2026-12-28T04:25:00Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nhl/articles/pete-deboer-fourth-line-lesson-061824208.html">Reunited fourth line delivers Islanders’ winner</a></h4><p>Yahoo Sports reports that Kyle MacLean scored the winner in a 2–1 victory over Ottawa after coach Pete DeBoer reunited him with Pierre Engvall and Casey Cizikas.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nhl/articles/pete-deboer-fourth-line-lesson-061824208.html">Yahoo Sports NHL</a> — published 2026-12-28T06:18:24Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/soccer/articles/made-troys-premier-league-team-235610965.html">Rashford makes Troy Deeney’s Premier League team of the week</a></h4><p>In a BBC selection carried by Yahoo Sports, Deeney picked Marcus Rashford after the Manchester United forward returned from injury and scored against Nottingham Forest.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/soccer/articles/made-troys-premier-league-team-235610965.html">Yahoo Sports Soccer</a> — published 2026-12-27T23:56:10Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/soccer/articles/were-good-run-maatsen-104622494.html">Three straight clean sheets lift Aston Villa to fifth</a></h4><p>Yahoo Sports reports that Villa’s 2–0 win over Leeds was its third straight Premier League victory without conceding. Defender Ian Maatsen credited the whole team for the defensive run.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/soccer/articles/were-good-run-maatsen-104622494.html">Yahoo Sports Soccer</a> — published 2026-12-28T10:46:22Z; retrieved 2026-12-28T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/golf/articles/journey-weirdest-club-golf-changed-024609314.html">A South Carolina course stood out in one writer’s golf year</a></h4><p>In a year-end piece carried by Yahoo Sports, James Colgan explains why Old Barnwell in Aiken was the best course he played in 2026.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/golf/articles/journey-weirdest-club-golf-changed-024609314.html">Yahoo Sports Golf</a> — published 2026-12-28T02:46:09Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/golf/articles/tiger-woods-noticed-one-thing-103000747.html">Tiger Woods gets more competitive reps in TGL opener</a></h4><p>Yahoo Sports reports that Woods played for Jupiter Links against Los Angeles on Sunday, continuing his comeback after returning at the Hero World Challenge earlier this month.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/golf/articles/tiger-woods-noticed-one-thing-103000747.html">Yahoo Sports Golf</a> — published 2026-12-28T10:30:00Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/tennis/articles/alexander-zverev-claims-novak-djokovic-020000585.html">Zverev praises Djokovic ahead of Six Kings Slam semifinal</a></h4><p>Yahoo Sports reports that Alexander Zverev beat Casper Ruud in straight sets, then called Novak Djokovic the best ever ahead of their semifinal.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/tennis/articles/alexander-zverev-claims-novak-djokovic-020000585.html">Yahoo Sports Tennis</a> — published 2026-12-28T02:00:00Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/tennis/articles/lorenzo-musetti-suggests-thinks-carlos-100000919.html">Musetti draws Alcaraz in Six Kings Slam semifinal</a></h4><p>Yahoo Sports reports that Lorenzo Musetti will face Carlos Alcaraz in the semifinals of the Six Kings Slam exhibition.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/tennis/articles/lorenzo-musetti-suggests-thinks-carlos-100000919.html">Yahoo Sports Tennis</a> — published 2026-12-28T10:00:00Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
 <h3>Scoreboard</h3>
 <p class="meta"><a href="https://www.nba.com/standings">NBA standings</a> · <a href="https://www.nfl.com/standings/">NFL standings</a> · <a href="https://www.nhl.com/standings/">NHL standings</a></p>
@@ -527,7 +515,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/nba-2026">FixtureDownload · NBA results</a> — published time unknown; retrieved 2026-12-28T05:00:12Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/nba-2026">FixtureDownload · NBA results</a> — published time unknown; retrieved 2026-12-28T11:00:11Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>NFL · 10 games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -585,7 +573,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2026-12-28T05:00:13Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2026-12-28T11:00:11Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>NHL · 14 games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -678,7 +666,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>SN+, ABTV</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api-web.nhle.com/v1/score/2026-12-27">NHL 2026-12-27 · scores feed</a> — published time unknown; retrieved 2026-12-28T05:00:09Z</li><li><a href="https://api-web.nhle.com/v1/score/2026-12-28">NHL 2026-12-28 · scores feed</a> — published time unknown; retrieved 2026-12-28T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://api-web.nhle.com/v1/score/2026-12-27">NHL 2026-12-27 · scores feed</a> — published time unknown; retrieved 2026-12-28T11:00:08Z</li><li><a href="https://api-web.nhle.com/v1/score/2026-12-28">NHL 2026-12-28 · scores feed</a> — published time unknown; retrieved 2026-12-28T11:00:08Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Premier League · 6 games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -716,8 +704,11 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2026-12-28T05:00:15Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2026-12-28T11:00:13Z</li></ul>
 <h3>Team Reports</h3>
+<article><h4><a href="https://sports.yahoo.com/nhl/articles/devils-suffer-4-1-loss-064712758.html">Devils drop fourth straight in 4–1 loss to Boston</a></h4><p>Yahoo Sports reports that New Jersey outshot Boston but still lost 4–1. The Devils will try to end their four-game skid on the road.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nhl/articles/devils-suffer-4-1-loss-064712758.html">Yahoo Sports NHL</a> — published 2026-12-28T06:47:12Z; retrieved 2026-12-28T11:00:02Z</li></ul>
+</article>
 <div class="scoreboard" tabindex="0"><table>
 <caption>NY Giants last 8 results · team score first · NFL regular season: 8–5–1 &#40;W–L–T&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -765,7 +756,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>W 27–21</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>NY Giants next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -783,7 +774,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Devils last 8 results · team score first · NHL regular season: 27–13–0 &#40;W–L–OTL&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -840,7 +831,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>NHLN, SN1, MSGSN, NESN</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027">Devils · schedule feed</a> — published time unknown; retrieved 2026-12-28T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027">Devils · schedule feed</a> — published time unknown; retrieved 2026-12-28T11:00:08Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Devils next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -861,7 +852,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>MSGSN, FOXLA+, Prime Video</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027">Devils · schedule feed</a> — published time unknown; retrieved 2026-12-28T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027">Devils · schedule feed</a> — published time unknown; retrieved 2026-12-28T11:00:08Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Inter Miami last 8 results · team score first · MLS season: 16–12–6 &#40;W–D–L&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -909,7 +900,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>L 1–2</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/mls-2026">FixtureDownload · MLS results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/mls-2026">FixtureDownload · MLS results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Barcelona last 8 results · team score first · La Liga season: 17–0–1 &#40;W–D–L&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -957,7 +948,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>W 3–2</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Barcelona next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -975,7 +966,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Arsenal last 8 results · team score first · Premier League season: 11–5–1 &#40;W–D–L&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1023,7 +1014,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>D 1–1</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Arsenal next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1041,7 +1032,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Como 1907 last 8 results · team score first · Serie A season: 10–3–3 &#40;W–D–L&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1089,7 +1080,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>L 0–2</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Como 1907 next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1107,27 +1098,27 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2026-12-28T05:00:17Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2026-12-28T11:00:14Z</li></ul>
 </section>
 <section id="desk-5"><h2>🤼 Squared Circle Digest</h2>
 <h3>Wrestling Headlines</h3>
-<article><h4><a href="https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-review-12-26-26/">POST Wrestling reviews AEW’s Holiday Bash</a></h4><p>POST Wrestling’s Collision Course podcast covers the Death Riders against The Cut and Divine Dominion against Thunder Rosa and Queen Aminata.</p>
-<ul class="sources"><li><a href="https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-review-12-26-26/">POST Wrestling</a> — published 2026-12-28T02:32:39Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-review-12-26-26/">POST Wrestling revisits AEW’s Holiday Bash</a></h4><p>In an earlier Collision Course episode, POST Wrestling reviewed the Dec. 26 card, including Death Riders against The Cut and Divine Dominion against Thunder Rosa and Queen Aminata.</p>
+<ul class="sources"><li><a href="https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-review-12-26-26/">POST Wrestling</a> — published 2026-12-28T02:32:39Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.postwrestling.com/2026/12/27/tim-heidecker-to-join-commentary-for-aew-halftime-havoc-match-to-air-on-youtube-and-myaew/">Tim Heidecker joins AEW commentary for Halftime Havoc</a></h4><p>POST Wrestling reports that the comedian will make his AEW commentary debut through a collaboration with The Onion. The match is set to air on YouTube and MyAEW.</p>
-<ul class="sources"><li><a href="https://www.postwrestling.com/2026/12/27/tim-heidecker-to-join-commentary-for-aew-halftime-havoc-match-to-air-on-youtube-and-myaew/">POST Wrestling</a> — published 2026-12-28T02:18:58Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://www.postwrestling.com/2026/12/27/tim-heidecker-to-join-commentary-for-aew-halftime-havoc-match-to-air-on-youtube-and-myaew/">Tim Heidecker set for AEW commentary debut at Holiday Bowl halftime</a></h4><p>POST Wrestling reported earlier that Heidecker will join commentary for an AEW match during Monday’s Arizona–Duke halftime. The match is set to stream on YouTube and MyAEW.</p>
+<ul class="sources"><li><a href="https://www.postwrestling.com/2026/12/27/tim-heidecker-to-join-commentary-for-aew-halftime-havoc-match-to-air-on-youtube-and-myaew/">POST Wrestling</a> — published 2026-12-28T02:18:58Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.fightful.com/wrestling-news/mosh-comments-after-wrestling-his-final-match-as-the-headbangers">The Headbangers win their farewell match</a></h4><p>Fightful reports that Mosh and Thrasher beat The Now on Dec. 26 in Parsippany, New Jersey. Mosh’s injury had pushed their retirement tour from July into December.</p>
-<ul class="sources"><li><a href="https://www.fightful.com/wrestling-news/mosh-comments-after-wrestling-his-final-match-as-the-headbangers">Fightful</a> — published 2026-12-28T04:32:51Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://www.fightful.com/wrestling-news/mosh-comments-after-wrestling-his-final-match-as-the-headbangers">The Headbangers go out with a win in Parsippany</a></h4><p>Fightful reported earlier that Mosh and Thrasher beat The Now in their final match on Dec. 26. Mosh’s injury had pushed the end of their retirement tour from July to December.</p>
+<ul class="sources"><li><a href="https://www.fightful.com/wrestling-news/mosh-comments-after-wrestling-his-final-match-as-the-headbangers">Fightful</a> — published 2026-12-28T04:32:51Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.wrestlinginc.com/2355695/aew-revolution-2027-mjf-most-important-show-ever-run/">MJF stakes big expectations on AEW Revolution 2027</a></h4><p>In earlier coverage, WrestlingInc reported that the AEW champion called Revolution the promotion’s most important show. AEW plans to run SoFi Stadium the same weekend as WrestleMania in Saudi Arabia.</p>
-<ul class="sources"><li><a href="https://www.wrestlinginc.com/2355695/aew-revolution-2027-mjf-most-important-show-ever-run/">WrestlingInc</a> — published 2026-12-27T22:00:00Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://www.wrestlinginc.com/2356513/wwe-jevon-evans-john-cena-impact-believe/">Je’Von Evans reflects on John Cena’s support</a></h4><p>In earlier WrestlingInc coverage, Evans discussed what Cena’s backing meant to him, including a personal invitation to the John Cena Classic.</p>
+<ul class="sources"><li><a href="https://www.wrestlinginc.com/2356513/wwe-jevon-evans-john-cena-impact-believe/">WrestlingInc</a> — published 2026-12-28T04:59:00Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.cagesideseats.com/cageside-seats-features/494035/tweets-of-the-week-tatum-paxley-holiday-flute-harley-cameron-christmas-song-more-becky-lynch-seth-rollins-maryse-aew-wwe">Wrestling’s holiday social roundup has flutes and festive covers</a></h4><p>Cageside Seats rounds up Tatum Paxley on flute, Harley Cameron and Kris Statlander’s holiday cover, and a mint chocolate debate between Becky Lynch and Seth Rollins.</p>
-<ul class="sources"><li><a href="https://www.cagesideseats.com/cageside-seats-features/494035/tweets-of-the-week-tatum-paxley-holiday-flute-harley-cameron-christmas-song-more-becky-lynch-seth-rollins-maryse-aew-wwe">Cageside Seats</a> — published 2026-12-28T03:00:00Z; retrieved 2026-12-28T05:00:03Z</li></ul>
+<article><h4><a href="https://www.cagesideseats.com/rumor-round-up/494051/rumor-roundup-dec-28-2026-royal-rumble-change-ricky-saints-status-wwe-aaa-in-the-usa-aew-tna">Rumor roundup casts doubt on 40-person Royal Rumble matches</a></h4><p>Cageside Seats says the rumored expansion of both Royal Rumble matches from 30 to 40 entrants now looks unlikely. WWE has not confirmed a change in the supplied report.</p>
+<ul class="sources"><li><a href="https://www.cagesideseats.com/rumor-round-up/494051/rumor-roundup-dec-28-2026-royal-rumble-change-ricky-saints-status-wwe-aaa-in-the-usa-aew-tna">Cageside Seats</a> — published 2026-12-28T06:00:00Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://411mania.com/wrestling/diamond-dallas-page-dominik-mysterio-should-retire-rey/">DDP wants Dominik Mysterio in Rey’s farewell match</a></h4><p>411mania reports that Diamond Dallas Page sees Dominik as wrestling’s best villain and thinks he should be Rey Mysterio’s final opponent.</p>
-<ul class="sources"><li><a href="https://411mania.com/wrestling/diamond-dallas-page-dominik-mysterio-should-retire-rey/">411mania</a> — published 2026-12-28T04:50:10Z; retrieved 2026-12-28T05:00:04Z</li></ul>
+<article><h4><a href="https://411mania.com/wrestling/memphis-wrestling-5-12-1984-review/">From the archives: Memphis Wrestling, May 1984</a></h4><p>411mania revisits the May 12, 1984, episode of Memphis Wrestling, featuring Dutch Mantell and Jimmy Hart.</p>
+<ul class="sources"><li><a href="https://411mania.com/wrestling/memphis-wrestling-5-12-1984-review/">411mania</a> — published 2026-12-28T05:00:33Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
 <h3>Meltzer 5-Star+ Ratings</h3>
 <div class="scoreboard" tabindex="0"><table>
@@ -1209,52 +1200,67 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>5</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://en.wikipedia.org/wiki/List_of_professional_wrestling_matches_rated_5_or_more_stars_by_Dave_Meltzer">Wikipedia · Dave Meltzer 5★+ list</a> — published time unknown; retrieved 2026-12-28T05:00:10Z</li></ul>
+<ul class="sources"><li><a href="https://en.wikipedia.org/wiki/List_of_professional_wrestling_matches_rated_5_or_more_stars_by_Dave_Meltzer">Wikipedia · Dave Meltzer 5★+ list</a> — published time unknown; retrieved 2026-12-28T11:00:09Z</li></ul>
 </section>
 <section id="desk-6"><h2>📱 From Your Feeds</h2>
 <h3>YouTube</h3>
 <article><h4><a href="https://www.youtube.com/watch?v=EUZG94JzxxU">Magnus Carlsen Won't Stop</a></h4><p>New video from GothamChess, posted Dec 27 at 12:46 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/watch?v=EUZG94JzxxU">GothamChess</a> — published 2026-12-27T17:46:34Z; retrieved 2026-12-28T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=EUZG94JzxxU">GothamChess</a> — published 2026-12-27T17:46:34Z; retrieved 2026-12-28T11:00:04Z</li></ul>
 </article>
 <article><h4><a href="https://www.youtube.com/shorts/zwSVb3Y0RBQ">CHICKENS CHESS</a></h4><p>New video from GothamChess, posted Dec 27 at 9:51 AM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/shorts/zwSVb3Y0RBQ">GothamChess</a> — published 2026-12-27T14:51:35Z; retrieved 2026-12-28T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/zwSVb3Y0RBQ">GothamChess</a> — published 2026-12-27T14:51:35Z; retrieved 2026-12-28T11:00:04Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/shorts/RL2pm-W7_e8">LaMelo used 1000 IQ🧠🏀</a></h4><p>New video from House of Highlights, posted Dec 28 at 12:59 AM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/RL2pm-W7_e8">House of Highlights</a> — published 2026-12-28T05:59:12Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
 <article><h4><a href="https://www.youtube.com/watch?v=92Ot1EeDxZ8">Austin Reaves TAKES OVER With Luka Out&#33; 40 PTS &amp; 9 AST vs Grizzlies 🔥</a></h4><p>New video from House of Highlights, posted Dec 27 at 11:31 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/watch?v=92Ot1EeDxZ8">House of Highlights</a> — published 2026-12-28T04:31:00Z; retrieved 2026-12-28T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=92Ot1EeDxZ8">House of Highlights</a> — published 2026-12-28T04:31:00Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
 <article><h4><a href="https://www.youtube.com/shorts/tSc59ITEXDQ">Yaxel almost THREW THE GAME😭✌️</a></h4><p>New video from House of Highlights, posted Dec 27 at 11:14 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/shorts/tSc59ITEXDQ">House of Highlights</a> — published 2026-12-28T04:14:58Z; retrieved 2026-12-28T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/tSc59ITEXDQ">House of Highlights</a> — published 2026-12-28T04:14:58Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
 <article><h4><a href="https://www.youtube.com/watch?v=n4B-OqTmLtU">THIS ENDING WAS INSANE&#33;&#33; 😱 Timberwolves vs Warriors 🔥</a></h4><p>New video from House of Highlights, posted Dec 27 at 11:02 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/watch?v=n4B-OqTmLtU">House of Highlights</a> — published 2026-12-28T04:02:16Z; retrieved 2026-12-28T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=n4B-OqTmLtU">House of Highlights</a> — published 2026-12-28T04:02:16Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
 <article><h4><a href="https://www.youtube.com/shorts/yKaIbWxTN_k">Draymond SMACKED LaMeLos FACE😭</a></h4><p>New video from House of Highlights, posted Dec 27 at 10:56 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/shorts/yKaIbWxTN_k">House of Highlights</a> — published 2026-12-28T03:56:50Z; retrieved 2026-12-28T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/yKaIbWxTN_k">House of Highlights</a> — published 2026-12-28T03:56:50Z; retrieved 2026-12-28T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.youtube.com/watch?v=0TLm_MDY5L4">STEPH CURRY HURT 😟 Leaves the Game With a Leg Injury 🙏</a></h4><p>New video from House of Highlights, posted Dec 27 at 10:52 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/watch?v=0TLm_MDY5L4">House of Highlights</a> — published 2026-12-28T03:52:01Z; retrieved 2026-12-28T05:00:04Z</li></ul>
+<article><h4><a href="https://www.youtube.com/shorts/y-LG7KURemU">AI Types the Code Now, So Be Able to Run the Software</a></h4><p>New video from Mischa van den Berg, posted Dec 27 at 12:05 PM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/y-LG7KURemU">Mischa van den Berg</a> — published 2026-12-27T17:05:23Z; retrieved 2026-12-28T11:00:04Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/shorts/GSVaz55-uA0">AI Is Replacing the Programmer Who Only Writes Code</a></h4><p>New video from Mischa van den Berg, posted Dec 27 at 6:04 AM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/GSVaz55-uA0">Mischa van den Berg</a> — published 2026-12-27T11:04:32Z; retrieved 2026-12-28T11:00:04Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/watch?v=EZdiVGwQECI">Tiny Desk Brasil: Criolo</a></h4><p>New video from NPR Music, posted Dec 28 at 5:00 AM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=EZdiVGwQECI">NPR Music</a> — published 2026-12-28T10:00:37Z; retrieved 2026-12-28T11:00:04Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/watch?v=lwq-ya4IsSM">He Threw 69 Straight Fastballs and the Rockies Still Couldn't Hit Them</a></h4><p>New video from Stark Raving Sports, posted Dec 27 at 4:04 PM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=lwq-ya4IsSM">Stark Raving Sports</a> — published 2026-12-27T21:04:13Z; retrieved 2026-12-28T11:00:04Z</li></ul>
 </article>
 <h3>Around the Web</h3>
 <article><h4><a href="https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/">Freenet 1.0 Launches as a Server-Free Web for Apps, but It Does Not Promise Anonymity</a></h4><p>New from gHacks, posted Dec 27 at 10:31 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/">gHacks</a> — published 2026-12-27T15:31:12Z; retrieved 2026-12-28T05:00:07Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/">gHacks</a> — published 2026-12-27T15:31:12Z; retrieved 2026-12-28T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://www.ghacks.net/2026/12/27/whatsapp-post-quantum-encryption-meta-2027/">WhatsApp Post-Quantum Encryption Reaches One-to-One Chats as Meta Targets the End of 2027</a></h4><p>New from gHacks, posted Dec 27 at 8:06 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2026/12/27/whatsapp-post-quantum-encryption-meta-2027/">gHacks</a> — published 2026-12-27T13:06:34Z; retrieved 2026-12-28T05:00:07Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2026/12/27/whatsapp-post-quantum-encryption-meta-2027/">gHacks</a> — published 2026-12-27T13:06:34Z; retrieved 2026-12-28T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://www.ghacks.net/2026/12/27/windows-smb-signing-flaw-adv260003/">Windows SMB Flaw ADV260003 Lets Attackers Forge Signed File Traffic, and Microsoft Has No Patch Yet</a></h4><p>New from gHacks, posted Dec 27 at 7:31 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2026/12/27/windows-smb-signing-flaw-adv260003/">gHacks</a> — published 2026-12-27T12:31:12Z; retrieved 2026-12-28T05:00:07Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2026/12/27/windows-smb-signing-flaw-adv260003/">gHacks</a> — published 2026-12-27T12:31:12Z; retrieved 2026-12-28T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://www.ghacks.net/2026/12/27/opengoal-jak-x-beta-pc-port-split-screen/">OpenGOAL Jak X Beta Puts the PS2 Combat Racer on PC With Offline Modes and Split-Screen</a></h4><p>New from gHacks, posted Dec 27 at 6:52 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2026/12/27/opengoal-jak-x-beta-pc-port-split-screen/">gHacks</a> — published 2026-12-27T11:52:34Z; retrieved 2026-12-28T05:00:07Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2026/12/27/opengoal-jak-x-beta-pc-port-split-screen/">gHacks</a> — published 2026-12-27T11:52:34Z; retrieved 2026-12-28T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://knickerblogger.net/2026/12/knicks-morning-news-2026-12-27/">Knicks Morning News &#40;2026.12.27&#41;</a></h4><p>New from KnickerBlogger, posted Dec 27 at 6:10 AM ET.</p>
-<ul class="sources"><li><a href="https://knickerblogger.net/2026/12/knicks-morning-news-2026-12-27/">KnickerBlogger</a> — published 2026-12-27T11:10:07Z; retrieved 2026-12-28T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://knickerblogger.net/2026/12/knicks-morning-news-2026-12-27/">KnickerBlogger</a> — published 2026-12-27T11:10:07Z; retrieved 2026-12-28T11:00:06Z</li></ul>
+</article>
+<article><h4><a href="https://www.npr.org/2026/12/28/nx-s1-6081586/why-pokemon-cards-are-growing-faster-than-your-retirement-account-encore">Why Pokémon cards are growing faster than your retirement account &#40;Encore&#41;</a></h4><p>New from The Indicator, posted Dec 28 at 3:00 AM ET.</p>
+<ul class="sources"><li><a href="https://www.npr.org/2026/12/28/nx-s1-6081586/why-pokemon-cards-are-growing-faster-than-your-retirement-account-encore">The Indicator</a> — published 2026-12-28T08:00:00Z; retrieved 2026-12-28T11:00:06Z</li></ul>
 </article>
 </section>
-<section id="sign-off"><h2>Sign-off</h2><p>That’s the midnight edition. Public Reddit was unavailable, and the desk had no verified index, ETF, stock or mortgage quotes for this issue. See you at breakfast.</p></section>
+<section id="sign-off"><h2>Sign-off</h2><p>That’s the morning edition. See you at noon. Data desk: Index, ETF, stock, gold and mortgage quotes weren’t verified; no major move was confirmed. The public r/squaredcircle read failed, and no private Reddit feed is connected.</p></section>
 <section class="disclosure" id="disclosure"><h2>Data desk disclosure</h2><ul>
 <li>Weather, markets and sports are snapshots taken at the times linked below. They may change after the edition cutoff.</li>
-<li>Article leads are up to three of the newest items per source from the 24 hours before the cutoff, as in the linked producer. 48 public article pages were read to check them; blocked or paywalled pages were not read further.</li>
+<li>Article leads are up to three of the newest items per source from the 24 hours before the cutoff, as in the linked producer. 47 public article pages were read to check them; blocked or paywalled pages were not read further.</li>
 <li>The public Reddit listing could not be read. No personal Reddit feed is connected.</li>
 <li>Gas prices are averages. No local pump price or mortgage quote was verified.</li>
 <li>6 of 30 watchlist instruments verified. Changes compare with the prior daily close or fixing. Times are UTC where shown.</li>
@@ -1262,7 +1268,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <li>NBA, NFL and Premier League results come from FixtureDownload’s public season feeds: final scores and fixtures only, without live status or TV listings.</li>
 <li>Season records use final results as retrieved. Soccer records cover domestic leagues; recent form can include other competitions.</li>
 <li>Meltzer 5-Star+ Ratings are parsed from Wikipedia’s list. It is secondary reference data, not Observer-verified, and the newest ratings can lag.</li>
-<li>51 of 54 article leads became briefs: 21 checked against article text, 27 from the publisher feed summary only and 3 from the headline alone.</li>
+<li>48 of 52 article leads became briefs: 24 checked against article text, 21 from the publisher feed summary only and 3 from the headline alone.</li>
 <li>Indexes: unavailable</li>
 <li>ETFs: unavailable</li>
 <li>Stock Watch: unavailable</li>
