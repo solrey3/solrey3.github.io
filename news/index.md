@@ -6,8 +6,8 @@ permalink: /news/
 
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="agent0-archive-sha256" content="754fc917d7d9892426e703f1bafe37f4e336d98bb597c073d8bd79c18aee7f1d">
-<title>The Midnight Dispatch — 2027-01-02 | Agent0 News</title><style>
+<meta name="agent0-archive-sha256" content="255799d58b5cd9ffc8e8cee4fb68e57f06b2dac20d3946254a0f1186dd6e96c4">
+<title>The Morning Dispatch — 2027-01-02 | Agent0 News</title><style>
 :root{color-scheme:dark;--bg:#171b29;--panel:#232a40;--text:#e5ecfc;--muted:#b8c4de;--line:#46536f;--link:#a8c7ff;--accent:#bde8a9}
 *{box-sizing:border-box}body{margin:0 auto;max-width:960px;padding:clamp(1rem,4vw,3rem);background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,sans-serif}
 a{color:var(--link);text-underline-offset:.17em}a:focus-visible{outline:2px solid var(--accent)}header,footer{border-block:1px solid var(--line);padding:.7rem 0}
@@ -17,8 +17,8 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 .scoreboard{overflow-x:auto;margin:.6rem 0}table{border-collapse:collapse;width:100%;text-align:left;min-width:23rem;font-variant-numeric:tabular-nums}caption{text-align:left;font-weight:bold;color:var(--accent)}th,td{padding:.45rem .6rem;border-bottom:1px solid var(--line)}th,tbody tr:nth-child(even){background:var(--panel)}.disclosure{margin:1rem 0}
 </style></head><body>
 <header><strong>AGENT0 NEWS</strong></header><main>
-<h1>The Midnight Dispatch — 2027-01-02</h1>
-<p class="meta">America/New_York · Coverage <time>2027-01-01T18:00:00-05:00</time> to <time>2027-01-02T00:00:00-05:00</time> · Generated <time>2027-01-02T05:05:40Z</time></p>
+<h1>The Morning Dispatch — 2027-01-02</h1>
+<p class="meta">America/New_York · Coverage <time>2027-01-02T00:00:00-05:00</time> to <time>2027-01-02T06:00:00-05:00</time> · Generated <time>2027-01-02T11:04:02Z</time></p>
 <nav aria-label="News desks">
 <a href="#desk-1">☀️ Shore Forecast &amp; Beyond</a>
 <a href="#desk-2">📰 Top Stories</a>
@@ -27,7 +27,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <a href="#desk-5">🤼 Squared Circle Digest</a>
 <a href="#desk-6">📱 From Your Feeds</a>
 <a href="#sign-off">Sign-off</a><a href="#disclosure">Data desk disclosure</a></nav>
-<blockquote>Midnight at the Shore, Saturday, Jan. 2, 2027. The U.S. and Israel resumed strikes on Iran, and Iranian missiles sent Tel Aviv residents into shelters. Oil jumped offshore while U.S. markets were closed. Georgia beat BYU 31–15, and the Devils lost 3–1 in Anaheim. Weather snapshots: Toms River was partly cloudy at 32°F, with 32–40°F forecast for Saturday. For Makati, the Pitogo reading was 30°C with patchy rain nearby. Saturday’s forecast there is 26–31°C.</blockquote>
+<blockquote>Good morning, Jersey Shore. The U.S. and Israel resumed major strikes on Iran Friday, and Iran retaliated across the Middle East. If you’re flying between Manila and Dubai or Doha this weekend, check with your airline before heading out. Philippine Airlines and Cebu Pacific have canceled flights. On the sports page, Wake Forest finally gets its first Rose Bowl after a rain delay.</blockquote>
 <section id="desk-1"><h2>☀️ Shore Forecast &amp; Beyond</h2>
 <h3>Toms River</h3>
 <p class="meta"><a href="https://wttr.in/Toms+River+NJ">Weather</a> · <a href="https://forecast.weather.gov/MapClick.php?lat=39.9537&amp;lon=-74.1979">NWS forecast</a></p>
@@ -39,24 +39,19 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <th scope="col">Time basis</th>
 </tr></thead><tbody>
 <tr>
-<td>32°F</td>
-<td>Partly Cloudy</td>
-<td>04:33 AM</td>
+<td>35°F</td>
+<td>Patchy rain nearby</td>
+<td>09:33 AM</td>
 <td>provider time; timezone unspecified</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://wttr.in/Toms+River+NJ?format=j1">wttr.in · Toms River</a> — published time unknown; retrieved 2027-01-02T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://wttr.in/Toms+River+NJ?format=j1">wttr.in · Toms River</a> — published time unknown; retrieved 2027-01-02T11:00:08Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Forecast</caption><thead><tr>
 <th scope="col">Local date</th>
 <th scope="col">High</th>
 <th scope="col">Low</th>
 </tr></thead><tbody>
-<tr>
-<td>2027&#45;01-01</td>
-<td>45°F</td>
-<td>30°F</td>
-</tr>
 <tr>
 <td>2027&#45;01-02</td>
 <td>40°F</td>
@@ -67,8 +62,13 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>37°F</td>
 <td>27°F</td>
 </tr>
+<tr>
+<td>2027&#45;01-04</td>
+<td>42°F</td>
+<td>32°F</td>
+</tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://wttr.in/Toms+River+NJ?format=j1">wttr.in · Toms River</a> — published time unknown; retrieved 2027-01-02T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://wttr.in/Toms+River+NJ?format=j1">wttr.in · Toms River</a> — published time unknown; retrieved 2027-01-02T11:00:08Z</li></ul>
 <h3>Makati</h3>
 <p class="meta"><a href="https://wttr.in/Makati+Philippines?m">Weather</a> · <a href="https://www.pagasa.dost.gov.ph/weather">PAGASA forecast</a></p>
 <div class="scoreboard" tabindex="0"><table>
@@ -81,11 +81,11 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <tr>
 <td>30°C</td>
 <td>Patchy rain nearby</td>
-<td>03:46 AM</td>
+<td>08:47 AM</td>
 <td>provider time; timezone unspecified</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://wttr.in/Makati+Philippines?format=j1">wttr.in · Pitogo</a> — published time unknown; retrieved 2027-01-02T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://wttr.in/Makati+Philippines?format=j1">wttr.in · Bel Air</a> — published time unknown; retrieved 2027-01-02T11:00:08Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Forecast</caption><thead><tr>
 <th scope="col">Local date</th>
@@ -108,108 +108,164 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>26°C</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://wttr.in/Makati+Philippines?format=j1">wttr.in · Pitogo</a> — published time unknown; retrieved 2027-01-02T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://wttr.in/Makati+Philippines?format=j1">wttr.in · Bel Air</a> — published time unknown; retrieved 2027-01-02T11:00:08Z</li></ul>
 </section>
 <section id="desk-2"><h2>📰 Top Stories</h2>
 <h3>Headlines</h3>
-<article><h4><a href="https://www.newsnationnow.com/politics/iran-plot-attack-telaviv-chemical-weapons/">U.S. intelligence raised possibility of an Iranian bioweapons attack</a></h4><p>NewsNation reports that U.S. intelligence agencies saw a risk of Iran using biological weapons against Israel within weeks. The files surfaced as President Trump defended the renewed strikes.</p>
-<ul class="sources"><li><a href="https://www.newsnationnow.com/politics/iran-plot-attack-telaviv-chemical-weapons/">NewsNation</a> — published 2027-01-02T04:28:43Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.morningbrew.com/stories/us-and-israeli-strikes-reignite-iran-war">U.S. and Israel resume major strikes on Iran</a></h4><p>Friday’s joint attacks marked the first major operations since summer in a war now 10 months old, Morning Brew reports. Iran struck back across the Middle East.</p>
+<ul class="sources"><li><a href="https://www.morningbrew.com/stories/us-and-israeli-strikes-reignite-iran-war">Morning Brew</a> — published 2027-01-02T09:45:00Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsnationnow.com/us-news/us-israeli-strikes-iran-several-days-newton/">Newton expects several days of strikes on Iran</a></h4><p>NewsNation reports that Newton expects the U.S. and Israeli offensive to last several days. Trump announced the renewed attacks Friday evening, accusing Iran of planning acts of terrorism.</p>
-<ul class="sources"><li><a href="https://www.newsnationnow.com/us-news/us-israeli-strikes-iran-several-days-newton/">NewsNation</a> — published 2027-01-02T03:04:05Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.morningbrew.com/stories/what-to-expect-new-congress">What to expect from the incoming Congress</a></h4><p>Morning Brew offers a preview of what to expect when the new Congress convenes.</p>
+<ul class="sources"><li><a href="https://www.morningbrew.com/stories/what-to-expect-new-congress">Morning Brew</a> — published 2027-01-02T05:01:00Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsnationnow.com/politics/live-updates-mother-of-all-bombs-used-in-new-iran-strikes/">U.S. says it bombed island used by Iran’s Revolutionary Guard</a></h4><p>U.S. Central Command said American forces dropped a GBU-43 bomb on an island used by Iran’s Revolutionary Guard, NewsNation reports.</p>
-<ul class="sources"><li><a href="https://www.newsnationnow.com/politics/live-updates-mother-of-all-bombs-used-in-new-iran-strikes/">NewsNation</a> — published 2027-01-02T02:53:42Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.morningbrew.com/stories/california-speak-to-a-human">California gives customers a way around the bot</a></h4><p>A new California law lets customers bypass automated customer service and speak to a person, Morning Brew reports.</p>
+<ul class="sources"><li><a href="https://www.morningbrew.com/stories/california-speak-to-a-human">Morning Brew</a> — published 2027-01-02T05:01:00Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/">White House releases four pages of Iran intelligence</a></h4><p>The White House made four previously classified pages public Friday night, The Hill reports. Trump had promised to release intelligence about Iran when he announced the strikes.</p>
-<ul class="sources"><li><a href="https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/">The Hill</a> — published 2027-01-02T03:55:15Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.newsnationnow.com/world/us-embassy-saudi-arabia-iraq-attacked/">Fire reported at U.S. Embassy in Riyadh, drone strikes in Baghdad</a></h4><p>NewsNation cites reports of a fire at the American embassy in Saudi Arabia’s capital and at least five drones hitting the U.S. Embassy in Baghdad.</p>
+<ul class="sources"><li><a href="https://www.newsnationnow.com/world/us-embassy-saudi-arabia-iraq-attacked/">NewsNation</a> — published 2027-01-02T09:42:44Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/">Fetterman breaks with Democratic leaders over Iran strikes</a></h4><p>Pennsylvania Sen. John Fetterman backed Trump’s latest strikes, The Hill reports. The Democrat has repeatedly joined Republicans to block war powers resolutions aimed at winding down U.S. operations in Iran.</p>
-<ul class="sources"><li><a href="https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/">The Hill</a> — published 2027-01-02T03:51:54Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.newsnationnow.com/politics/iran-plot-attack-telaviv-chemical-weapons/">U.S. intelligence raised concerns about a possible biological attack on Israel</a></h4><p>NewsNation reported earlier that U.S. intelligence agencies considered an Iranian biological attack on Israel possible within weeks. The assessment surfaced as President Trump defended the renewed strikes.</p>
+<ul class="sources"><li><a href="https://www.newsnationnow.com/politics/iran-plot-attack-telaviv-chemical-weapons/">NewsNation</a> — published 2027-01-02T04:28:43Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/">Trump plans morning briefing on Iran strikes</a></h4><p>Trump is due to address the renewed offensive at a morning briefing, The Hill reports. Explosions were heard in Tehran and elsewhere across Iran.</p>
-<ul class="sources"><li><a href="https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/">The Hill</a> — published 2027-01-02T03:39:04Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.newsnationnow.com/us-news/us-israeli-strikes-iran-several-days-newton/">Newton expects several days of strikes against Iran</a></h4><p>In earlier coverage, NewsNation reported that Newton expected the joint U.S. and Israeli operation to last several days. Trump announced the renewed attacks Friday evening.</p>
+<ul class="sources"><li><a href="https://www.newsnationnow.com/us-news/us-israeli-strikes-iran-several-days-newton/">NewsNation</a> — published 2027-01-02T03:04:05Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/">Trump plans 35% tariffs on Canadian cars and parts</a></h4><p>In earlier coverage, Reason questioned whether the proposed tariffs meet Section 232’s national security test. Some Canadian vehicles and parts previously faced a 25% tariff.</p>
-<ul class="sources"><li><a href="https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/">Reason</a> — published 2027-01-01T22:23:47Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.csmonitor.com/World/2027/0102/favorite-photos-2026">A year through the eyes of Monitor photographers</a></h4><p>The Christian Science Monitor’s annual photography collection looks back at 2026 through portraits, landscapes and scenes of everyday life.</p>
+<ul class="sources"><li><a href="https://www.csmonitor.com/World/2027/0102/favorite-photos-2026">The Christian Science Monitor</a> — published 2027-01-02T10:00:11Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://reason.com/volokh/2027/01/01/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-91/">Federal appeals roundup asks when a dispute is ready for court</a></h4><p>Earlier Friday, Reason published the Institute for Justice’s weekly survey of appeals rulings, including cases about how clearly plaintiffs must spell out their claims and when courts should hear them.</p>
-<ul class="sources"><li><a href="https://reason.com/volokh/2027/01/01/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-91/">Reason</a> — published 2027-01-01T20:30:17Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/">White House releases four pages of Iran intelligence</a></h4><p>The Hill reported earlier that the White House released previously classified documents Friday night. Trump had promised to make intelligence public when announcing the strikes.</p>
+<ul class="sources"><li><a href="https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/">The Hill</a> — published 2027-01-02T03:55:15Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsweek.com/video-shows-us-mother-of-all-bombs-strike-on-iran-what-is-the-gbu-43-12912543">U.S. military releases video of 21,600-pound bomb strike in Iran</a></h4><p>Newsweek reports that military footage shows a GBU-43 hitting an Iranian island in the offensive’s first hour. It marks the first reported use of the massive conventional bomb against Iran.</p>
-<ul class="sources"><li><a href="https://www.newsweek.com/video-shows-us-mother-of-all-bombs-strike-on-iran-what-is-the-gbu-43-12912543">Newsweek</a> — published 2027-01-02T04:35:53Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/">Fetterman breaks with Democrats to back Iran strikes</a></h4><p>The Hill reported earlier that Pennsylvania Sen. John Fetterman supported Friday’s strikes. He has repeatedly joined Republicans to block Democratic war powers resolutions on Iran.</p>
+<ul class="sources"><li><a href="https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/">The Hill</a> — published 2027-01-02T03:51:54Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsweek.com/democrats-vow-every-constitutional-tool-to-stop-trump-on-new-iran-strikes-12912258">Democratic leaders pledge congressional fight over Iran strikes</a></h4><p>Top congressional Democrats condemned the renewed attacks and pledged to use legislative and constitutional powers to halt the conflict as a new Congress prepares to take office, Newsweek reports.</p>
-<ul class="sources"><li><a href="https://www.newsweek.com/democrats-vow-every-constitutional-tool-to-stop-trump-on-new-iran-strikes-12912258">Newsweek</a> — published 2027-01-02T02:51:38Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/">Trump expected to address Iran strikes at morning briefing</a></h4><p>The Hill’s earlier live coverage flagged a morning briefing by Trump and reported explosions in Tehran and elsewhere in Iran.</p>
+<ul class="sources"><li><a href="https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/">The Hill</a> — published 2027-01-02T03:39:04Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.newsweek.com/sports/ncaa/georgia-peach-bowl-cfp-win-highlights-brutal-stat-for-falcons-12912231">Georgia has more wins at the Falcons’ stadium than the Falcons do</a></h4><p>Friday’s Peach Bowl victory over BYU gave Georgia three wins at Mercedes-Benz Stadium, Newsweek notes. The Falcons have one, and they get to call the place home.</p>
-<ul class="sources"><li><a href="https://www.newsweek.com/sports/ncaa/georgia-peach-bowl-cfp-win-highlights-brutal-stat-for-falcons-12912231">Newsweek</a> — published 2027-01-02T02:24:07Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/">Trump administration plans 35% tariffs on Canadian vehicles and parts</a></h4><p>In earlier analysis, Reason noted that some imports previously faced a 25% tariff and questioned whether the higher rate could withstand a legal challenge under Section 232’s national security provisions.</p>
+<ul class="sources"><li><a href="https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/">Reason</a> — published 2027-01-01T22:23:47Z; retrieved 2027-01-02T11:00:02Z</li></ul>
+</article>
+<article><h4><a href="https://reason.com/volokh/2027/01/01/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-91/">Federal appeals roundup tackles sprawling complaints and courtroom timing</a></h4><p>An earlier Institute for Justice roundup in Reason examines federal appeals rulings on how plaintiffs present their claims and when disputes are ready for court.</p>
+<ul class="sources"><li><a href="https://reason.com/volokh/2027/01/01/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-91/">Reason</a> — published 2027-01-01T20:30:17Z; retrieved 2027-01-02T11:00:02Z</li></ul>
+</article>
+<article><h4><a href="https://www.newsweek.com/map-countries-targeted-iran-us-israeli-strikes-12912950">Iran targets five countries in retaliation for joint strikes</a></h4><p>Newsweek reports that Iran’s Revolutionary Guards targeted Israel, Saudi Arabia, Qatar, the United Arab Emirates and Kuwait. The U.S. and Israeli attacks targeted Iranian officials and nuclear and military facilities.</p>
+<ul class="sources"><li><a href="https://www.newsweek.com/map-countries-targeted-iran-us-israeli-strikes-12912950">Newsweek</a> — published 2027-01-02T10:30:08Z; retrieved 2027-01-02T11:00:01Z</li></ul>
+</article>
+<article><h4><a href="https://www.newsweek.com/entertainment/p-valley-season-3-episode-6-mercedes-death-diamond-return-12911623">A familiar face returns at a painful moment on P-Valley</a></h4><p>Newsweek’s episode recap finds Chucalissa coming together over Mercedes’ fate just as another familiar character makes an unexpected return.</p>
+<ul class="sources"><li><a href="https://www.newsweek.com/entertainment/p-valley-season-3-episode-6-mercedes-death-diamond-return-12911623">Newsweek</a> — published 2027-01-02T10:00:00Z; retrieved 2027-01-02T11:00:01Z</li></ul>
+</article>
+<article><h4><a href="https://www.newsweek.com/newsweeks-2028-presidential-power-rankings-january-1-2027-12905666">Buttigieg climbs as Harris slips in Newsweek’s 2028 rankings</a></h4><p>Newsweek now places former Transportation Secretary Pete Buttigieg among the early favorites for the Democratic presidential nomination. Kamala Harris moved down the magazine’s list.</p>
+<ul class="sources"><li><a href="https://www.newsweek.com/newsweeks-2028-presidential-power-rankings-january-1-2027-12905666">Newsweek</a> — published 2027-01-02T10:00:00Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
 <h3>Philippines</h3>
-<article><h4><a href="https://www.philstar.com/headlines/2027/01/02/2580529/11-year-old-boy-among-2-fireworks-deaths-doh-logs-802-injuries">Philippines records 802 fireworks injuries and two deaths</a></h4><p>Philstar reports that the Department of Health counted 802 fireworks injuries from Dec. 21 through Jan. 2, including 496 newly reported cases. An 11-year-old boy was among the two people who died.</p>
-<ul class="sources"><li><a href="https://www.philstar.com/headlines/2027/01/02/2580529/11-year-old-boy-among-2-fireworks-deaths-doh-logs-802-injuries">Philstar</a> — published 2027-01-02T03:16:00Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.philstar.com/headlines/2027/01/02/2580548/philippine-embassy-israel-suspends-consular-services-warns-pinoys-amid-iran-attacks">Philippine Embassy in Tel Aviv to close Monday</a></h4><p>Philstar reports that the embassy will close its premises and suspend consular services Jan. 4 under security guidance from Israel’s Home Front Command.</p>
+<ul class="sources"><li><a href="https://www.philstar.com/headlines/2027/01/02/2580548/philippine-embassy-israel-suspends-consular-services-warns-pinoys-amid-iran-attacks">Philstar</a> — published 2027-01-02T09:27:00Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.philstar.com/headlines/2027/01/02/2580408/ombudsman-filed-81-cases-amid-flood-control-probe-2026">Flood control investigation led to 81 cases in 2026</a></h4><p>Philstar reported earlier that the Philippine Ombudsman filed 81 cases involving ₱12.3 billion in public funds. The tally includes 55 graft cases, 23 malversation cases, two plunder cases and one ethics case.</p>
-<ul class="sources"><li><a href="https://www.philstar.com/headlines/2027/01/02/2580408/ombudsman-filed-81-cases-amid-flood-control-probe-2026">Philstar</a> — published 2027-01-01T16:00:00Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.philstar.com/headlines/2027/01/02/2580539/over-73000-fake-overseas-job-ads-removed-2026-dmw">Philippines removes more than 73,000 fake overseas job ads</a></h4><p>The Department of Migrant Workers says it worked with Meta Philippines and TikTok Philippines to take down 73,134 fraudulent overseas job listings in 2026, Philstar reports.</p>
+<ul class="sources"><li><a href="https://www.philstar.com/headlines/2027/01/02/2580539/over-73000-fake-overseas-job-ads-removed-2026-dmw">Philstar</a> — published 2027-01-02T06:32:00Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.philstar.com/headlines/2027/01/02/2580410/3-water-agencies-face-abolition-if-senate-bill-becomes-law">Philippine Senate bill would abolish three water agencies</a></h4><p>In earlier coverage, Philstar reported that Senate Bill 2659 would eliminate three existing agencies and establish a Department of Water Resources and an independent Water Regulatory Commission.</p>
-<ul class="sources"><li><a href="https://www.philstar.com/headlines/2027/01/02/2580410/3-water-agencies-face-abolition-if-senate-bill-becomes-law">Philstar</a> — published 2027-01-01T16:00:00Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.philstar.com/headlines/2027/01/02/2580529/11-year-old-boy-among-2-fireworks-deaths-doh-logs-802-injuries">Philippines records 802 fireworks injuries and two deaths</a></h4><p>Philstar reported earlier that the Department of Health counted 802 injuries nationwide from Dec. 21 through Jan. 2. An 11-year-old boy was among the two people who died.</p>
+<ul class="sources"><li><a href="https://www.philstar.com/headlines/2027/01/02/2580529/11-year-old-boy-among-2-fireworks-deaths-doh-logs-802-injuries">Philstar</a> — published 2027-01-02T03:16:00Z; retrieved 2027-01-02T11:00:01Z</li></ul>
 </article>
-<article><h4><a href="https://www.rappler.com/world/us-canada/california-storm-disrupts-new-year-day-celebrations-triggers-floods-mudslides-2027/">California storm closes roads and leaves at least one person missing</a></h4><p>Some California neighborhoods were under hip-deep water after a New Year’s Day storm, Rappler reports. Flooding and mudslides also hit areas already damaged by wildfires.</p>
-<ul class="sources"><li><a href="https://www.rappler.com/world/us-canada/california-storm-disrupts-new-year-day-celebrations-triggers-floods-mudslides-2027/">Rappler</a> — published 2027-01-02T04:21:37Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.rappler.com/business/flight-cancellations-us-israel-strikes-iran-january-2027/">Philippine Airlines and Cebu Pacific cancel Middle East flights</a></h4><p>Rappler reports cancellations on Manila routes to Dubai and Doha for Jan. 2 and 3. Cebu Pacific passengers booked to or from Dubai through Jan. 31 can rebook free or convert their bookings into travel credit.</p>
+<ul class="sources"><li><a href="https://www.rappler.com/business/flight-cancellations-us-israel-strikes-iran-january-2027/">Rappler</a> — published 2027-01-02T10:49:03Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.rappler.com/world/middle-east/us-israel-attacks-question-fate-iran-supreme-leader-mojtaba-khamenei-january-2-2027/">Renewed strikes raise questions about Iran’s absent supreme leader</a></h4><p>Rappler reports that Mojtaba Khamenei has made no public appearance in the 10 months since succeeding his father as supreme leader. No public photograph or audio recording has emerged in that time.</p>
-<ul class="sources"><li><a href="https://www.rappler.com/world/middle-east/us-israel-attacks-question-fate-iran-supreme-leader-mojtaba-khamenei-january-2-2027/">Rappler</a> — published 2027-01-02T03:28:28Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.rappler.com/voices/thought-leaders/philippines-spy-law-new-espionage-act/">Philippine espionage measure draws criticism over arrests and convictions</a></h4><p>A Rappler commentary argues that the New Espionage Act would make suspected spies easier to arrest but harder to convict. The author urges the Senate to revise the measure.</p>
+<ul class="sources"><li><a href="https://www.rappler.com/voices/thought-leaders/philippines-spy-law-new-espionage-act/">Rappler</a> — published 2027-01-02T09:50:41Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/">Where January’s special nonworking days apply in the Philippines</a></h4><p>Rappler lists the provinces, cities and towns covered by presidential proclamations declaring special nonworking days in January 2027.</p>
-<ul class="sources"><li><a href="https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-january-2027/">Rappler</a> — published 2027-01-02T03:19:10Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.rappler.com/philippines/marcos-urged-veto-items-proposed-budget-2027/">Watchdog urges Marcos to veto ₱500 billion in 2027 budget items</a></h4><p>Social Watch Philippines says the spending provisions it questions include ₱101.3 billion under the discretion of the Office of the President, Rappler reports.</p>
+<ul class="sources"><li><a href="https://www.rappler.com/philippines/marcos-urged-veto-items-proposed-budget-2027/">Rappler</a> — published 2027-01-02T09:15:34Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.abs-cbn.com/news/world/2027/1/2/pope-warns-against-worship-of-power-in-new-year-homily-1155">Pope Leo cautions against the pursuit of power</a></h4><p>In his New Year’s Day homily, Pope Leo said neither dominance nor technological advances could give people the peace and freedom they seek, ABS-CBN reports.</p>
-<ul class="sources"><li><a href="https://www.abs-cbn.com/news/world/2027/1/2/pope-warns-against-worship-of-power-in-new-year-homily-1155">ABS-CBN</a> — published 2027-01-02T03:55:26Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://www.abs-cbn.com/news/nation/2027/1/2/tv-patrol-ambulansya-wasak-matapos-masabugan-ng-ilegal-na-paputok-sa-sampaloc-manila-1851">Illegal fireworks wreck an ambulance in Manila</a></h4><p>ABS-CBN reports that the blast occurred in Sampaloc. Manila police say they have identified suspects in two separate illegal fireworks incidents and plan to file charges.</p>
+<ul class="sources"><li><a href="https://www.abs-cbn.com/news/nation/2027/1/2/tv-patrol-ambulansya-wasak-matapos-masabugan-ng-ilegal-na-paputok-sa-sampaloc-manila-1851">ABS-CBN</a> — published 2027-01-02T10:51:57Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.abs-cbn.com/news/world/2027/1/2/latest-developments-us-israel-strike-iran-1042">Tehran vows retaliation after renewed U.S. and Israeli attacks</a></h4><p>ABS-CBN reports that Iran promised to retaliate after the United States and Israel launched another major round of strikes across the country Saturday local time.</p>
-<ul class="sources"><li><a href="https://www.abs-cbn.com/news/world/2027/1/2/latest-developments-us-israel-strike-iran-1042">ABS-CBN</a> — published 2027-01-02T02:42:03Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://www.abs-cbn.com/news/nation/2027/1/2/tv-patrol-bata-patay-matapos-masabugan-nang-pinulot-na-paputok-sa-navotas-city-1835">Child dies after picking up a firework in Navotas City</a></h4><p>ABS-CBN reports that a child in Navotas City died when a firework exploded after the child picked it up.</p>
+<ul class="sources"><li><a href="https://www.abs-cbn.com/news/nation/2027/1/2/tv-patrol-bata-patay-matapos-masabugan-nang-pinulot-na-paputok-sa-navotas-city-1835">ABS-CBN</a> — published 2027-01-02T10:35:12Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.abs-cbn.com/news/world/2027/1/2/iran-missile-fire-forces-tel-aviv-residents-underground-1029">Iranian missiles send Tel Aviv residents underground</a></h4><p>Air raid sirens sent Tel Aviv residents into bomb shelters and underground garages early Saturday as Iran fired missiles in response to the U.S. and Israeli strikes, ABS-CBN reports.</p>
-<ul class="sources"><li><a href="https://www.abs-cbn.com/news/world/2027/1/2/iran-missile-fire-forces-tel-aviv-residents-underground-1029">ABS-CBN</a> — published 2027-01-02T02:29:26Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://www.abs-cbn.com/news/regions/2027/1/2/lalaki-binugbog-ninakawan-umano-ng-mahigit-10-suspek-sa-nueva-ecija-1755">Man, 21, reportedly beaten and robbed in Nueva Ecija</a></h4><p>More than 10 people allegedly attacked and robbed a 21-year-old man in Cabanatuan City’s Imelda District on Dec. 31, leaving him injured, ABS-CBN reports.</p>
+<ul class="sources"><li><a href="https://www.abs-cbn.com/news/regions/2027/1/2/lalaki-binugbog-ninakawan-umano-ng-mahigit-10-suspek-sa-nueva-ecija-1755">ABS-CBN</a> — published 2027-01-02T09:55:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
 <h3>AI &amp; Tech Desk</h3>
-<article><h4><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/">Soap bubbles offer a model for quantum vortices</a></h4><p>Earlier Friday, Ars Technica explained how the math describing a soap solution flowing around an obstacle also describes the behavior of certain quantum vortices.</p>
-<ul class="sources"><li><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/">Ars Technica</a> — published 2027-01-01T19:01:50Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/">Soap bubbles offer a window into quantum physics</a></h4><p>Ars Technica reported earlier that the math describing how a soap solution flows around an obstacle also models the behavior of exotic quantum vortices.</p>
+<ul class="sources"><li><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/">Ars Technica</a> — published 2027-01-01T19:01:50Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/">Bacterial debris can change a cell’s internal clock</a></h4><p>Ars Technica reported earlier that bacterial debris can reset cellular clocks, but different cells respond differently. Researchers still don’t know what drives the effect.</p>
-<ul class="sources"><li><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/">Ars Technica</a> — published 2027-01-01T17:01:02Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/">Bacterial debris can reset a cell’s internal clock</a></h4><p>In earlier coverage, Ars Technica reported that cells respond differently to bacterial debris that resets their internal clocks. Researchers still don’t know what drives the effect.</p>
+<ul class="sources"><li><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/">Ars Technica</a> — published 2027-01-01T17:01:02Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/">New book spotlights three decades of women in NSA computing</a></h4><p>An earlier Ars Technica feature looks at Eileen Buckholtz’s new book about women who worked in computing at the National Security Agency from the 1960s through the 1980s.</p>
-<ul class="sources"><li><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/">Ars Technica</a> — published 2027-01-01T16:21:15Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/">The women behind three decades of NSA computing</a></h4><p>An earlier Ars Technica feature explores Eileen Buckholtz’s new book about women who worked in computing at the National Security Agency from the 1960s through the 1980s.</p>
+<ul class="sources"><li><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/">Ars Technica</a> — published 2027-01-01T16:21:15Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Hacker News links to report of Stewart Brand’s death</a></h4><p>A headline shared on Hacker News says Stewart Brand has died.</p>
-<ul class="sources"><li><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Hacker News</a> — published time unknown; retrieved 2027-01-02T05:00:10Z</li><li><a href="https://news.ycombinator.com/item?id=51155532">Hacker News discussion</a> — published 2027-01-02T02:42:33Z; retrieved 2027-01-02T05:00:10Z</li></ul>
+<article><h4><a href="https://font.subf.dev/?v=8">Maple Mono 8 brings rounded lettering and variable weight</a></h4><p>A Hacker News listing describes Maple Mono 8 as an open-source, rounded monospaced font with variable weight.</p>
+<ul class="sources"><li><a href="https://font.subf.dev/?v=8">Hacker News</a> — published time unknown; retrieved 2027-01-02T11:00:09Z</li><li><a href="https://news.ycombinator.com/item?id=51157653">Hacker News discussion</a> — published 2027-01-02T08:15:53Z; retrieved 2027-01-02T11:00:09Z</li></ul>
 </article>
-<article><h4><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">A year in large language models, seen through tool use</a></h4><p>A retrospective listed on Hacker News describes 2026 as the year large language models used tools in a loop.</p>
-<ul class="sources"><li><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">Hacker News</a> — published time unknown; retrieved 2027-01-02T05:00:10Z</li><li><a href="https://news.ycombinator.com/item?id=51154827">Hacker News discussion</a> — published 2027-01-02T01:14:47Z; retrieved 2027-01-02T05:00:10Z</li></ul>
+<article><h4><a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">A critique of benchmarking for the Blood language</a></h4><p>A Hacker News listing points to a post questioning the quality of benchmarking for the Blood programming language.</p>
+<ul class="sources"><li><a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">Hacker News</a> — published time unknown; retrieved 2027-01-02T11:00:09Z</li><li><a href="https://news.ycombinator.com/item?id=51156787">Hacker News discussion</a> — published 2027-01-02T05:49:21Z; retrieved 2027-01-02T11:00:09Z</li></ul>
 </article>
-<article><h4><a href="https://news.ycombinator.com/item?id=51147014">Which tools help avoid AI lock-in?</a></h4><p>An earlier Hacker News discussion asks readers which tools they use to avoid AI lock-in.</p>
-<ul class="sources"><li><a href="https://news.ycombinator.com/item?id=51147014">Hacker News</a> — published time unknown; retrieved 2027-01-02T05:00:10Z</li><li><a href="https://news.ycombinator.com/item?id=51147014">Hacker News discussion</a> — published 2027-01-01T14:12:19Z; retrieved 2027-01-02T05:00:10Z</li></ul>
+<article><h4><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Hacker News links to a report of Stewart Brand’s death</a></h4><p>An earlier Hacker News listing points to a headline reporting that Stewart Brand has died.</p>
+<ul class="sources"><li><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Hacker News</a> — published time unknown; retrieved 2027-01-02T11:00:09Z</li><li><a href="https://news.ycombinator.com/item?id=51155532">Hacker News discussion</a> — published 2027-01-02T02:42:33Z; retrieved 2027-01-02T11:00:09Z</li></ul>
 </article>
 </section>
 <section id="desk-3"><h2>📈 Business &amp; Markets</h2>
 <h3>Business Newswire</h3>
-<article><h4><a href="https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67">Oil jumps offshore as bitcoin slides following Iran strikes</a></h4><p>MarketWatch reports that crude prices jumped on offshore platforms including Hyperliquid as bitcoin fell. U.S. markets were closed for New Year’s Day, so the oil move wasn’t a regular U.S. trading-session result.</p>
-<ul class="sources"><li><a href="https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67">MarketWatch</a> — published 2027-01-02T02:26:00Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67">Oil jumps offshore and bitcoin slips as Iran strikes resume</a></h4><p>MarketWatch reported earlier that crude prices jumped on offshore platforms including Hyperliquid as the strikes began. U.S. markets were closed for New Year’s Day.</p>
+<ul class="sources"><li><a href="https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67">MarketWatch</a> — published 2027-01-02T02:26:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd">Should two children share in a $650,000 retirement account?</a></h4><p>An earlier MarketWatch personal finance column took up a reader’s question about whether a husband’s two children should share in his 401&#40;k&#41;. Both spouses began saving for retirement after they married.</p>
-<ul class="sources"><li><a href="https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd">MarketWatch</a> — published 2027-01-01T20:30:00Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd">Should two children share in their father’s $650,000 401&#40;k&#41;?</a></h4><p>In an earlier MarketWatch column, a reader who began saving for retirement alongside a spouse after marriage asks whether the husband’s two children should receive part of his retirement account.</p>
+<ul class="sources"><li><a href="https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd">MarketWatch</a> — published 2027-01-01T20:30:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457">Six stocks to revisit after year-end tax selling</a></h4><p>In an earlier analysis, MarketWatch identified six stocks it considers potential January bargains after investors sold shares to realize tax losses.</p>
-<ul class="sources"><li><a href="https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457">MarketWatch</a> — published 2027-01-01T18:04:00Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457">Six stocks that took a hit from year-end tax selling</a></h4><p>In earlier analysis, MarketWatch highlighted six stocks it considers potential January bargains after investors sold shares to realize tax losses.</p>
+<ul class="sources"><li><a href="https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457">MarketWatch</a> — published 2027-01-01T18:04:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.forbes.com/sites/brianmazique/2027/01/01/mercedes-mon-says-shes-now-the-highest-paid-woman-in-wrestling-history/">Mercedes Moné signs multiyear AEW deal and claims pay record</a></h4><p>Forbes reports that Mercedes Moné signed a new multiyear contract with AEW. Moné says the agreement makes her the highest-paid woman in professional wrestling history.</p>
-<ul class="sources"><li><a href="https://www.forbes.com/sites/brianmazique/2027/01/01/mercedes-mon-says-shes-now-the-highest-paid-woman-in-wrestling-history/">Forbes</a> — published 2027-01-02T03:06:18Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.forbes.com/sites/lanceeliot/2027/01/02/how-ai-shapes-our-emotions-and-how-our-emotions-shape-ai/">How AI and human emotions influence each other</a></h4><p>A Forbes analysis argues that AI can influence how people feel while human emotions shape AI in return. The author calls for more research into both effects.</p>
+<ul class="sources"><li><a href="https://www.forbes.com/sites/lanceeliot/2027/01/02/how-ai-shapes-our-emotions-and-how-our-emotions-shape-ai/">Forbes</a> — published 2027-01-02T08:15:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://www.forbes.com/sites/joshshepardson/2027/01/01/nfl-week-17-saturday-player-props-parker-washington-and-travis-kelce/">Saturday NFL preview focuses on Parker Washington and Travis Kelce</a></h4><p>Forbes examines player prop bets involving Parker Washington and Travis Kelce ahead of Saturday’s Commanders-Jaguars and Chiefs-Chargers games.</p>
-<ul class="sources"><li><a href="https://www.forbes.com/sites/joshshepardson/2027/01/01/nfl-week-17-saturday-player-props-parker-washington-and-travis-kelce/">Forbes</a> — published 2027-01-02T02:44:22Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://www.forbes.com/sites/brianmazique/2027/01/01/mercedes-mon-says-shes-now-the-highest-paid-woman-in-wrestling-history/">Mercedes Moné says her new AEW contract sets a pay record</a></h4><p>Forbes reported earlier that Moné signed a multiyear AEW contract. She says the deal makes her the highest-paid woman in wrestling history.</p>
+<ul class="sources"><li><a href="https://www.forbes.com/sites/brianmazique/2027/01/01/mercedes-mon-says-shes-now-the-highest-paid-woman-in-wrestling-history/">Forbes</a> — published 2027-01-02T03:06:18Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
+<h3>Indexes</h3>
+<div class="scoreboard" tabindex="0"><table>
+<caption>Juice public market board · Yahoo Finance snapshots · points</caption><thead><tr>
+<th scope="col">Instrument</th>
+<th scope="col">Value</th>
+<th scope="col">Change</th>
+<th scope="col">Change %</th>
+<th scope="col">52&#45;week range</th>
+<th scope="col">As of</th>
+</tr></thead><tbody>
+<tr>
+<td><a href="https://solrey3.com/juice/dispatches/2026-12-31-noon-dispatch.html">S&amp;P 500</a></td>
+<td>7,244.26</td>
+<td>&#45;87.18</td>
+<td>&#45;1.19%</td>
+<td>6,316.91–7,844.52</td>
+<td>2026&#45;12-31T17:00:11Z · intraday</td>
+</tr>
+<tr>
+<td><a href="https://solrey3.com/juice/dispatches/2026-12-31-noon-dispatch.html">Dow Jones Industrial Average</a></td>
+<td>49,409.14</td>
+<td>&#45;553.37</td>
+<td>&#45;1.11%</td>
+<td>45,057.28–54,744.33</td>
+<td>2026&#45;12-31T17:00:11Z · intraday</td>
+</tr>
+<tr>
+<td><a href="https://solrey3.com/juice/dispatches/2026-12-31-noon-dispatch.html">Nasdaq Composite</a></td>
+<td>24,376.814</td>
+<td>&#45;353.006</td>
+<td>&#45;1.43%</td>
+<td>20,690.25–27,722.75</td>
+<td>2026&#45;12-31T17:00:08Z · intraday</td>
+</tr>
+<tr>
+<td><a href="https://solrey3.com/juice/dispatches/2026-12-31-noon-dispatch.html">Russell 2000</a></td>
+<td>2,609.281</td>
+<td>&#45;35.899</td>
+<td>&#45;1.36%</td>
+<td>2,404.99–3,069.71</td>
+<td>2026&#45;12-31T16:45:10Z · intraday</td>
+</tr>
+</tbody></table></div>
+<ul class="sources"><li><a href="https://solrey3.com/juice/dispatches/2026-12-31-noon-dispatch.html">Juice public market board · Yahoo Finance snapshots</a> — published time unknown; retrieved 2027-01-02T11:00:18Z</li></ul>
 <h3>Federal Funds Rate</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Latest dated effective rate</caption><thead><tr>
@@ -223,7 +279,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>4&#46;0–4.25%</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://markets.newyorkfed.org/api/rates/unsecured/effr/last/5.json">New York Fed</a> — published time unknown; retrieved 2027-01-02T05:00:09Z</li></ul>
+<ul class="sources"><li><a href="https://markets.newyorkfed.org/api/rates/unsecured/effr/last/5.json">New York Fed</a> — published time unknown; retrieved 2027-01-02T11:00:08Z</li></ul>
 <h3>Forex</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>ECB reference rates via Frankfurter</caption><thead><tr>
@@ -259,7 +315,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>2026&#45;12-31</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api.frankfurter.dev/v1/2026-01-03..2027-01-02?base=USD&amp;symbols=EUR,PHP,CNY">ECB reference rates via Frankfurter</a> — published time unknown; retrieved 2027-01-02T05:00:19Z</li></ul>
+<ul class="sources"><li><a href="https://api.frankfurter.dev/v1/2026-01-03..2027-01-02?base=USD&amp;symbols=EUR,PHP,CNY">ECB reference rates via Frankfurter</a> — published time unknown; retrieved 2027-01-02T11:00:18Z</li></ul>
 <h3>ETFs</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Stock Analysis · regular-session closes · USD</caption><thead><tr>
@@ -311,7 +367,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>2026&#45;12-31</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://stockanalysis.com/etf/oneq/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:11Z</li><li><a href="https://stockanalysis.com/etf/schd/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:11Z</li><li><a href="https://stockanalysis.com/etf/vxus/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:11Z</li><li><a href="https://stockanalysis.com/etf/vbr/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:12Z</li><li><a href="https://stockanalysis.com/etf/vnq/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:12Z</li></ul>
+<ul class="sources"><li><a href="https://stockanalysis.com/etf/oneq/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:10Z</li><li><a href="https://stockanalysis.com/etf/schd/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:10Z</li><li><a href="https://stockanalysis.com/etf/vxus/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:10Z</li><li><a href="https://stockanalysis.com/etf/vbr/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:11Z</li><li><a href="https://stockanalysis.com/etf/vnq/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:11Z</li></ul>
 <h3>Stock Watch</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Stock Analysis · regular-session closes · USD</caption><thead><tr>
@@ -427,8 +483,35 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>2026&#45;12-31</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://stockanalysis.com/stocks/nvda/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:12Z</li><li><a href="https://stockanalysis.com/stocks/tsm/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:12Z</li><li><a href="https://stockanalysis.com/stocks/amd/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:12Z</li><li><a href="https://stockanalysis.com/stocks/amzn/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:13Z</li><li><a href="https://stockanalysis.com/stocks/nflx/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:13Z</li><li><a href="https://stockanalysis.com/stocks/tsla/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:13Z</li><li><a href="https://stockanalysis.com/stocks/pypl/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:13Z</li><li><a href="https://stockanalysis.com/stocks/brk.b/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:13Z</li><li><a href="https://stockanalysis.com/stocks/axp/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:14Z</li><li><a href="https://stockanalysis.com/stocks/schw/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:14Z</li><li><a href="https://stockanalysis.com/stocks/rl/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:14Z</li><li><a href="https://stockanalysis.com/stocks/cost/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:14Z</li><li><a href="https://stockanalysis.com/stocks/ups/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T05:00:14Z</li></ul>
+<ul class="sources"><li><a href="https://stockanalysis.com/stocks/nvda/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:11Z</li><li><a href="https://stockanalysis.com/stocks/tsm/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:11Z</li><li><a href="https://stockanalysis.com/stocks/amd/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:12Z</li><li><a href="https://stockanalysis.com/stocks/amzn/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:12Z</li><li><a href="https://stockanalysis.com/stocks/nflx/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:12Z</li><li><a href="https://stockanalysis.com/stocks/tsla/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:12Z</li><li><a href="https://stockanalysis.com/stocks/pypl/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:12Z</li><li><a href="https://stockanalysis.com/stocks/brk.b/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:13Z</li><li><a href="https://stockanalysis.com/stocks/axp/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:13Z</li><li><a href="https://stockanalysis.com/stocks/schw/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:13Z</li><li><a href="https://stockanalysis.com/stocks/rl/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:13Z</li><li><a href="https://stockanalysis.com/stocks/cost/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:13Z</li><li><a href="https://stockanalysis.com/stocks/ups/history/">Stock Analysis · regular-session closes</a> — published time unknown; retrieved 2027-01-02T11:00:14Z</li></ul>
 <h3>Commodities &amp; Crypto</h3>
+<div class="scoreboard" tabindex="0"><table>
+<caption>Juice public market board · Yahoo Finance snapshots</caption><thead><tr>
+<th scope="col">Instrument</th>
+<th scope="col">Value</th>
+<th scope="col">Change</th>
+<th scope="col">Change %</th>
+<th scope="col">52&#45;week range</th>
+<th scope="col">As of</th>
+</tr></thead><tbody>
+<tr>
+<td><a href="https://solrey3.com/juice/dispatches/2026-12-31-noon-dispatch.html">WTI futures · USD/barrel · Feb 2027</a></td>
+<td>81&#46;16</td>
+<td>&#43;4.80</td>
+<td>&#43;6.29%</td>
+<td>55&#46;76–119.48</td>
+<td>2026&#45;12-31T16:04:58Z · intraday</td>
+</tr>
+<tr>
+<td><a href="https://solrey3.com/juice/dispatches/2026-12-31-noon-dispatch.html">Gold futures · USD/oz · Feb 2027</a></td>
+<td>3,581.80</td>
+<td>&#43;48.20</td>
+<td>&#43;1.36%</td>
+<td>3,425.20–5,586.20</td>
+<td>2026&#45;12-31T16:04:51Z · intraday</td>
+</tr>
+</tbody></table></div>
+<ul class="sources"><li><a href="https://solrey3.com/juice/dispatches/2026-12-31-noon-dispatch.html">Juice public market board · Yahoo Finance snapshots</a> — published time unknown; retrieved 2027-01-02T11:00:18Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Kraken · completed UTC daily candles</caption><thead><tr>
 <th scope="col">Instrument</th>
@@ -463,7 +546,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>2027&#45;01-01</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=XBTUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2027-01-02T05:00:19Z</li><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=ETHUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2027-01-02T05:00:19Z</li><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=SOLUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2027-01-02T05:00:19Z</li></ul>
+<ul class="sources"><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=XBTUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2027-01-02T11:00:18Z</li><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=ETHUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2027-01-02T11:00:18Z</li><li><a href="https://api.kraken.com/0/public/OHLC?interval=1440&amp;pair=SOLUSD">Kraken · completed UTC daily candles</a> — published time unknown; retrieved 2027-01-02T11:00:18Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>U.S. EIA · spot prices &#40;not futures&#41;</caption><thead><tr>
 <th scope="col">Instrument</th>
@@ -482,7 +565,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>2026&#45;12-29</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://www.eia.gov/dnav/pet/hist/RWTCD.htm">U.S. EIA · spot prices &#40;not futures&#41;</a> — published time unknown; retrieved 2027-01-02T05:00:19Z</li></ul>
+<ul class="sources"><li><a href="https://www.eia.gov/dnav/pet/hist/RWTCD.htm">U.S. EIA · spot prices &#40;not futures&#41;</a> — published time unknown; retrieved 2027-01-02T11:00:18Z</li></ul>
 <h3>Mortgage &amp; Gas</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Fuel prices · averages</caption><thead><tr>
@@ -492,69 +575,69 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 </tr></thead><tbody>
 <tr>
 <td>U.S. regular</td>
-<td>$3.3345</td>
-<td>2027&#45;01-01</td>
+<td>$3.3340</td>
+<td>2027&#45;01-02</td>
 </tr>
 <tr>
 <td>U.S. mid-grade</td>
-<td>$3.8658</td>
-<td>2027&#45;01-01</td>
+<td>$3.8510</td>
+<td>2027&#45;01-02</td>
 </tr>
 <tr>
 <td>U.S. premium</td>
-<td>$4.2512</td>
-<td>2027&#45;01-01</td>
+<td>$4.2388</td>
+<td>2027&#45;01-02</td>
 </tr>
 <tr>
 <td>U.S. diesel</td>
-<td>$4.8532</td>
-<td>2027&#45;01-01</td>
+<td>$4.8385</td>
+<td>2027&#45;01-02</td>
 </tr>
 <tr>
 <td>New Jersey regular</td>
-<td>$3.3561</td>
-<td>2027&#45;01-01</td>
+<td>$3.3541</td>
+<td>2027&#45;01-02</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://gasprices.aaa.com/">AAA Fuel Prices</a> — published time unknown; retrieved 2027-01-02T05:00:11Z</li></ul>
+<ul class="sources"><li><a href="https://gasprices.aaa.com/">AAA Fuel Prices</a> — published time unknown; retrieved 2027-01-02T11:00:10Z</li></ul>
 </section>
 <section id="desk-4"><h2>🏟️ Sports — Newswire &amp; Scoreboard</h2>
 <h3>Sports Newswire</h3>
-<article><h4><a href="https://sports.yahoo.com/nba/article/shoving-match-between-neemias-queta-and-jaren-jackson-jr-leads-to-double-techs-in-celtics-jazz-040019097.html">Queta and Jackson draw matching technicals in Boston-Utah game</a></h4><p>Boston’s Neemias Queta and Utah’s Jaren Jackson Jr. grabbed each other’s jerseys while battling for rebounding position in the second quarter, Yahoo Sports reports. Both drew technical fouls.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nba/article/shoving-match-between-neemias-queta-and-jaren-jackson-jr-leads-to-double-techs-in-celtics-jazz-040019097.html">Yahoo Sports NBA</a> — published 2027-01-02T04:00:19Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nba/articles/nothing-worry-says-paul-george-082252209.html">Paul George downplays elbow scare against Utah</a></h4><p>George landed on his left elbow during the fourth quarter of Boston’s game against the Jazz and didn’t return, Yahoo Sports reports. He attributed the scare to hitting his funny bone.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nba/articles/nothing-worry-says-paul-george-082252209.html">Yahoo Sports NBA</a> — published 2027-01-02T08:22:52Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/nba/articles/steve-kerr-steph-curry-open-032455204.html">Curry and Kerr were out of the loop on Warriors’ Davis trade</a></h4><p>Warriors GM Mike Dunleavy Jr. didn’t consult Stephen Curry or Steve Kerr before trading Draymond Green for Anthony Davis, Yahoo Sports reports. Both said that was how the process should have worked.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nba/articles/steve-kerr-steph-curry-open-032455204.html">Yahoo Sports NBA</a> — published 2027-01-02T03:24:55Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nba/articles/3-thoughts-zaccharie-risacher-mavericks-063100598.html">Mavericks chase seventh straight win as Risacher returns to Atlanta</a></h4><p>Dallas visits Atlanta on the second night of a back-to-back, Yahoo Sports reports. Zaccharie Risacher faces the team that traded him, while the Hawks are missing Jalen Johnson with a sprained left ankle.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nba/articles/3-thoughts-zaccharie-risacher-mavericks-063100598.html">Yahoo Sports NBA</a> — published 2027-01-02T06:31:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/mens-college-basketball/articles/kansas-jayhawks-huge-melvin-council-033348340.html">Kansas guard Melvin Council Jr. probable for Big 12 opener</a></h4><p>The Big 12 lists Council as probable for Saturday’s game against No. 22 West Virginia, Yahoo Sports reports. He broke a bone in his right foot during practice Nov. 9.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/mens-college-basketball/articles/kansas-jayhawks-huge-melvin-council-033348340.html">Yahoo Sports NCAAB</a> — published 2027-01-02T03:33:48Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/mens-college-basketball/articles/indiana-men-basketball-vs-usc-103000338.html">Indiana hosts USC in Saturday afternoon basketball</a></h4><p>Yahoo Sports previews the Hoosiers’ home matchup with the Trojans, with television and streaming information, betting odds and predictions.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/mens-college-basketball/articles/indiana-men-basketball-vs-usc-103000338.html">Yahoo Sports NCAAB</a> — published 2027-01-02T10:30:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/mens-college-basketball/articles/hornseth-scores-16-mason-falslev-011849140.html">No. 17 Utah State pulls away from Westminster, 87–57</a></h4><p>Utah State opened the second half with a 12–1 run after going 1 for 18 from three before halftime, the AP reports via Yahoo Sports. Will Hornseth scored 16 points and Mason Falslev added 15.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/mens-college-basketball/articles/hornseth-scores-16-mason-falslev-011849140.html">Yahoo Sports NCAAB</a> — published 2027-01-02T01:18:49Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/mens-college-basketball/articles/channel-tennessee-basketball-vs-vanderbilt-100454962.html">Unbeaten Vanderbilt meets Tennessee to open SEC play</a></h4><p>Vanderbilt is one of four unbeaten teams left in men’s college basketball, Yahoo Sports reports. Watch the point guards: Vanderbilt’s Tyler Tanner and Tennessee’s Terrence Hill Jr.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/mens-college-basketball/articles/channel-tennessee-basketball-vs-vanderbilt-100454962.html">Yahoo Sports NCAAB</a> — published 2027-01-02T10:04:54Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/nfl/articles/falcons-coach-remains-cagey-release-042352748.html">Falcons release James Pearce Jr. after reported practice fight</a></h4><p>Atlanta released pass rusher James Pearce Jr. after a reported fight with teammate Za’Darius Smith, Yahoo Sports reports. Coach Kevin Stefanski offered few details about the decision.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nfl/articles/falcons-coach-remains-cagey-release-042352748.html">Yahoo Sports NFL</a> — published 2027-01-02T04:23:52Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nfl/articles/nfl-games-today-week-17-103031619.html">How to watch Saturday’s Week 17 NFL games</a></h4><p>Yahoo Sports lays out the television schedule for Saturday’s NFL action as the regular season enters its final stretch.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nfl/articles/nfl-games-today-week-17-103031619.html">Yahoo Sports NFL</a> — published 2027-01-02T10:30:31Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/nfl/articles/david-bailey-thrilled-pro-bowl-034913464.html">Pro Bowl pick David Bailey needs two sacks to set rookie record</a></h4><p>Bailey has 13 sacks and two games left to break the NFL rookie record, Yahoo Sports reports. His next opportunity comes Sunday against Minnesota.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nfl/articles/david-bailey-thrilled-pro-bowl-034913464.html">Yahoo Sports NFL</a> — published 2027-01-02T03:49:13Z; retrieved 2027-01-02T05:00:02Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nfl/articles/commanders-play-down-level-opponent-101658517.html">Washington faces the 11–4 Jaguars with its division hopes on the line</a></h4><p>The Commanders trail by a game in the NFC East with two to play, Yahoo Sports reports. Their season has been a curious one: a win over the 11–5 Bengals and a loss to the 3–12 Titans.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nfl/articles/commanders-play-down-level-opponent-101658517.html">Yahoo Sports NFL</a> — published 2027-01-02T10:16:58Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/college-football/articles/football-fan-byu-kalani-sitake-044212894.html">Georgia beats BYU 31–15 to reach playoff semifinals</a></h4><p>Georgia advanced with a Peach Bowl quarterfinal win Friday, Yahoo Sports reports. Even after the loss, BYU coach Kalani Sitake said he was looking forward to watching the semifinals.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/college-football/articles/football-fan-byu-kalani-sitake-044212894.html">Yahoo Sports NCAAF</a> — published 2027-01-02T04:42:12Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/college-football/articles/bowl-game-schedule-today-previewing-103045803.html">Rain pushes Wake Forest’s first Rose Bowl to Saturday</a></h4><p>Wake Forest meets Texas in a playoff quarterfinal delayed by Southern California rain, Yahoo Sports reports. The Demon Deacons earned a school-record 12th win by beating Miami for the ACC title.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/college-football/articles/bowl-game-schedule-today-previewing-103045803.html">Yahoo Sports NCAAF</a> — published 2027-01-02T10:30:45Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/mlb/articles/2027-south-side-sox-top-022056688.html">Christian Coppola lands at No. 57 on South Side Sox prospect list</a></h4><p>In a profile carried by Yahoo Sports, South Side Sox ranks right-hander Christian Coppola 57th among its prospects. He posted a 1.69 ERA over 37⅓ innings at St. Joseph’s in 2026.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/mlb/articles/2027-south-side-sox-top-022056688.html">Yahoo Sports MLB</a> — published 2027-01-02T02:20:56Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/mlb/articles/2027-south-side-sox-top-022056688.html">Jersey right-hander Christian Coppola ranks 57th on South Side Sox prospect list</a></h4><p>An earlier South Side Sox profile carried by Yahoo Sports credits the New Jersey native with a 1.69 ERA over 37⅓ innings at St. Joseph’s in 2026.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/mlb/articles/2027-south-side-sox-top-022056688.html">Yahoo Sports MLB</a> — published 2027-01-02T02:20:56Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/nhl/articles/former-penguins-big-forward-exits-034952079.html">Devils report: Anthony Mantha leaves Anaheim game with leg injury</a></h4><p>Devils forward Anthony Mantha injured his leg during Friday’s game against the Ducks, Yahoo Sports reports. The injury could keep him out for an extended stretch.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/nhl/articles/former-penguins-big-forward-exits-034952079.html">Yahoo Sports NHL</a> — published 2027-01-02T03:49:52Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/nhl/articles/panthers-home-winning-streak-matchup-091103433.html">Panthers put three-game home winning streak on the line against Montreal</a></h4><p>Florida hosts the Canadiens in Sunrise on Saturday, Yahoo Sports reports. The Panthers enter at 24–11–6 and Montreal at 21–13–8.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/nhl/articles/panthers-home-winning-streak-matchup-091103433.html">Yahoo Sports NHL</a> — published 2027-01-02T09:11:03Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/soccer/articles/quote-pep-guardiola-illustrates-where-021600901.html">Why Manchester City might want Cherki closer to goal</a></h4><p>An analysis carried by Yahoo Sports argues that Rayan Cherki should get more touches in the attacking third, especially against teams defending deep. Pep Guardiola made a similar case in April.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/soccer/articles/quote-pep-guardiola-illustrates-where-021600901.html">Yahoo Sports Soccer</a> — published 2027-01-02T02:16:00Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/soccer/articles/roma-launch-talks-boca-juniors-105100337.html">Roma opens talks for Boca Juniors midfielder Milton Delgado</a></h4><p>A report carried by Yahoo Sports says Roma has begun talks over Delgado. The Italian club sees the Boca Juniors midfielder as a potential long-term addition.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/soccer/articles/roma-launch-talks-boca-juniors-105100337.html">Yahoo Sports Soccer</a> — published 2027-01-02T10:51:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/golf/articles/pga-tour-pro-decided-play-023125695.html">Michael Kim switches sides for a New Year’s round in Texas</a></h4><p>PGA Tour pro Michael Kim spent New Year’s Day playing left-handed at Maridoe Country Club outside Dallas, Yahoo Sports reports. He set out to hit every shot that way.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/golf/articles/pga-tour-pro-decided-play-023125695.html">Yahoo Sports Golf</a> — published 2027-01-02T02:31:25Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/golf/articles/biggest-sporting-comeback-2027-tiger-070000837.html">Could Tiger Woods make his comeback at the Masters?</a></h4><p>A commentary carried by Yahoo Sports picks a possible Masters return for the 15-time major champion as the sporting comeback to watch in 2027.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/golf/articles/biggest-sporting-comeback-2027-tiger-070000837.html">Yahoo Sports Golf</a> — published 2027-01-02T07:00:00Z; retrieved 2027-01-02T11:00:02Z</li></ul>
 </article>
-<article><h4><a href="https://sports.yahoo.com/tennis/articles/impressive-emma-raducanu-wins-first-021308236.html">Raducanu beats Parry in straight sets on return from injury</a></h4><p>Britain’s Emma Raducanu defeated France’s Diane Parry at the United Cup for her first victory in six months following an injury layoff, Yahoo Sports reports.</p>
-<ul class="sources"><li><a href="https://sports.yahoo.com/tennis/articles/impressive-emma-raducanu-wins-first-021308236.html">Yahoo Sports Tennis</a> — published 2027-01-02T02:13:08Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://sports.yahoo.com/tennis/articles/iva-jovic-makes-alex-eala-100000142.html">Alex Eala and Iva Jovic draw fourth seeds at ASB Classic</a></h4><p>Eala and Jovic face Ingrid Neel and Giuliana Olmos in their opening doubles match, Yahoo Sports reports. The Filipina-American pairing played together in Auckland and Indian Wells last year.</p>
+<ul class="sources"><li><a href="https://sports.yahoo.com/tennis/articles/iva-jovic-makes-alex-eala-100000142.html">Yahoo Sports Tennis</a> — published 2027-01-02T10:00:00Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
 <h3>Scoreboard</h3>
 <p class="meta"><a href="https://www.nba.com/standings">NBA standings</a> · <a href="https://www.nfl.com/standings/">NFL standings</a> · <a href="https://www.nhl.com/standings/">NHL standings</a></p>
@@ -685,7 +768,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/nba-2026">FixtureDownload · NBA results</a> — published time unknown; retrieved 2027-01-02T05:00:21Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/nba-2026">FixtureDownload · NBA results</a> — published time unknown; retrieved 2027-01-02T11:00:19Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>NFL · 14 games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -763,7 +846,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2027-01-02T05:00:22Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2027-01-02T11:00:19Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>NHL · 19 games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -886,7 +969,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>Prime Video, MSGSN, KING, KONG</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api-web.nhle.com/v1/score/2027-01-01">NHL 2027-01-01 · scores feed</a> — published time unknown; retrieved 2027-01-02T05:00:10Z</li><li><a href="https://api-web.nhle.com/v1/score/2027-01-02">NHL 2027-01-02 · scores feed</a> — published time unknown; retrieved 2027-01-02T05:00:10Z</li></ul>
+<ul class="sources"><li><a href="https://api-web.nhle.com/v1/score/2027-01-01">NHL 2027-01-01 · scores feed</a> — published time unknown; retrieved 2027-01-02T11:00:09Z</li><li><a href="https://api-web.nhle.com/v1/score/2027-01-02">NHL 2027-01-02 · scores feed</a> — published time unknown; retrieved 2027-01-02T11:00:09Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Premier League · 10 games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -944,7 +1027,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2027-01-02T05:00:22Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2027-01-02T11:00:20Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>La Liga · 9 games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -997,7 +1080,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2027-01-02T05:00:23Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2027-01-02T11:00:21Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Serie A · 10 games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1055,7 +1138,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2027-01-02T05:00:23Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 <h3>Team Reports</h3>
 <div class="scoreboard" tabindex="0"><table>
 <caption>NY Giants last 8 results · team score first · NFL regular season: 8–6–1 &#40;W–L–T&#41;</caption><thead><tr>
@@ -1104,7 +1187,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>W 19–11</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>NY Giants next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1122,7 +1205,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/nfl-2026">FixtureDownload · NFL results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Devils last 8 results · team score first · NHL regular season: 27–15–0 &#40;W–L–OTL&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1179,7 +1262,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>ESPN+, HULU, Disney+, TSN4</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027">Devils · schedule feed</a> — published time unknown; retrieved 2027-01-02T05:00:10Z</li></ul>
+<ul class="sources"><li><a href="https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027">Devils · schedule feed</a> — published time unknown; retrieved 2027-01-02T11:00:09Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Devils next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1200,7 +1283,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>SN+, MSGSN, NBCSCA</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027">Devils · schedule feed</a> — published time unknown; retrieved 2027-01-02T05:00:10Z</li></ul>
+<ul class="sources"><li><a href="https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027">Devils · schedule feed</a> — published time unknown; retrieved 2027-01-02T11:00:09Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Barcelona last 8 results · team score first · La Liga season: 17–0–1 &#40;W–D–L&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1248,7 +1331,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>W 3–2</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Barcelona next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1266,7 +1349,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/la-liga-2026">FixtureDownload · La Liga results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Arsenal last 8 results · team score first · Premier League season: 12–5–1 &#40;W–D–L&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1314,7 +1397,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>D 2–2</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Arsenal next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1332,7 +1415,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/epl-2026">FixtureDownload · Premier League results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Como 1907 last 8 results · team score first · Serie A season: 10–3–3 &#40;W–D–L&#41;</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1380,7 +1463,7 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>L 0–2</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li><li><a href="https://fixturedownload.com/results/champions-league-2026">FixtureDownload · Champions League results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 <div class="scoreboard" tabindex="0"><table>
 <caption>Como 1907 next games</caption><thead><tr>
 <th scope="col">Time ET</th>
@@ -1398,27 +1481,27 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>scheduled</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2027-01-02T05:00:24Z</li></ul>
+<ul class="sources"><li><a href="https://fixturedownload.com/results/serie-a-2026">FixtureDownload · Serie A results</a> — published time unknown; retrieved 2027-01-02T11:00:22Z</li></ul>
 </section>
 <section id="desk-5"><h2>🤼 Squared Circle Digest</h2>
 <h3>Wrestling Headlines</h3>
-<article><h4><a href="https://www.postwrestling.com/2027/01/01/aew-dynamite-new-years-smash-review-1-1-27-cafe-exclusive/">Two titles change hands at AEW’s New Year’s Smash</a></h4><p>POST Wrestling’s John Pollock reviews two title changes on Dynamite and the AEW world championship match between MJF and Konosuke Takeshita.</p>
-<ul class="sources"><li><a href="https://www.postwrestling.com/2027/01/01/aew-dynamite-new-years-smash-review-1-1-27-cafe-exclusive/">POST Wrestling</a> — published 2027-01-02T02:00:56Z; retrieved 2027-01-02T05:00:05Z</li></ul>
+<article><h4><a href="https://www.postwrestling.com/2027/01/01/wwe-smackdown-review-1-1-27-live-1105pm-et/">SmackDown returns to three hours with Naraku’s debut</a></h4><p>In an earlier POST Wrestling review, Wai Ting and Neal Flanagan covered Friday’s show, including Jayne against Flair, Priest against Fenix and Cody against Corbin.</p>
+<ul class="sources"><li><a href="https://www.postwrestling.com/2027/01/01/wwe-smackdown-review-1-1-27-live-1105pm-et/">POST Wrestling</a> — published 2027-01-02T04:08:45Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.postwrestling.com/2027/01/01/wwe-smackdown-review-1-1-27-live-1105pm-et/">POST Wrestling reviews the year’s first three-hour SmackDown</a></h4><p>POST Wrestling scheduled Wai Ting and Neal Flanagan’s review for 11:05 p.m. ET Friday, with Priest vs. Fenix, Jayne vs. Flair and Rhodes vs. Corbin on the rundown.</p>
-<ul class="sources"><li><a href="https://www.postwrestling.com/2027/01/01/wwe-smackdown-review-1-1-27-live-1105pm-et/">POST Wrestling</a> — published 2027-01-02T01:15:45Z; retrieved 2027-01-02T05:00:05Z</li></ul>
+<article><h4><a href="https://www.postwrestling.com/2027/01/01/aew-dynamite-new-years-smash-review-1-1-27-cafe-exclusive/">Two titles change hands at AEW’s New Year’s Smash</a></h4><p>In an earlier POST Wrestling review, John Pollock covered the two title changes and MJF’s AEW World Championship match against Konosuke Takeshita.</p>
+<ul class="sources"><li><a href="https://www.postwrestling.com/2027/01/01/aew-dynamite-new-years-smash-review-1-1-27-cafe-exclusive/">POST Wrestling</a> — published 2027-01-02T02:00:56Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.fightful.com/wrestling-news/wwe-smackdown-results-1-1-2027-jacy-jayne-vs-charlotte-flair-cody-rhodes-shiloh-hill-more">Two title matches headline New Year’s Day SmackDown in Tampa</a></h4><p>Fightful has the Jan. 1 results from Benchmark International Arena, including Jacy Jayne against Charlotte Flair and appearances by Cody Rhodes and Shiloh Hill.</p>
-<ul class="sources"><li><a href="https://www.fightful.com/wrestling-news/wwe-smackdown-results-1-1-2027-jacy-jayne-vs-charlotte-flair-cody-rhodes-shiloh-hill-more">Fightful</a> — published 2027-01-02T04:25:00Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://www.fightful.com/wrestling-news/ajpw-new-years-wars-results-1-2-27-ren-ayabe-wins-battle-royal-tag-title-bout-takes-place">Ren Ayabe wins battle royal to close All Japan’s New Year’s Wars</a></h4><p>Fightful reports that 1,472 fans attended All Japan Pro Wrestling’s seven-match card at Korakuen Hall in Tokyo. Ayabe won the closing battle royal.</p>
+<ul class="sources"><li><a href="https://www.fightful.com/wrestling-news/ajpw-new-years-wars-results-1-2-27-ren-ayabe-wins-battle-royal-tag-title-bout-takes-place">Fightful</a> — published 2027-01-02T06:21:33Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.wrestlinginc.com/2361829/street-profits-earn-wwe-tag-team-title-shot/">Street Profits earn Jan. 8 shot at WWE tag team titles</a></h4><p>The Street Profits became the top contenders on Friday’s SmackDown, WrestlingInc reports. Dawkins and Ford will challenge The MFTs for the championships next Friday.</p>
-<ul class="sources"><li><a href="https://www.wrestlinginc.com/2361829/street-profits-earn-wwe-tag-team-title-shot/">WrestlingInc</a> — published 2027-01-02T03:31:06Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://www.wrestlinginc.com/2361841/aew-dynamite-new-years-smash-wwe-smackdown-january-1-2027-4-things-hated-loved-opinion-review/">AEW and WWE’s New Year’s Day doubleheader gets a mixed review</a></h4><p>WrestlingInc picks four highlights and four disappointments from Friday’s AEW Dynamite: New Year’s Smash and WWE SmackDown.</p>
+<ul class="sources"><li><a href="https://www.wrestlinginc.com/2361841/aew-dynamite-new-years-smash-wwe-smackdown-january-1-2027-4-things-hated-loved-opinion-review/">WrestlingInc</a> — published 2027-01-02T05:28:00Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://www.cagesideseats.com/wwe/494633/tamyra-mensah-stock-wwe-olympicsdefends-megalomaniacal-thots-comments-trashes-pro-wrestling-business-retires-christian-values">Tamyra Mensah-Stock announces retirement after criticizing wrestling</a></h4><p>Cageside Seats reported earlier that Mensah-Stock defended her criticism of the wrestling industry and announced her retirement. She performed in NXT as Tyra Mae Steele before WWE released her in April 2026.</p>
-<ul class="sources"><li><a href="https://www.cagesideseats.com/wwe/494633/tamyra-mensah-stock-wwe-olympicsdefends-megalomaniacal-thots-comments-trashes-pro-wrestling-business-retires-christian-values">Cageside Seats</a> — published 2027-01-01T15:15:00Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://www.cagesideseats.com/rumor-round-up/494859/rumor-roundup-jan-2-2027-nikki-bella-issue-vince-mcmahon-docuseries-wwe-signings-aew-tna">Nikki Bella reflects on speaking up during her latest WWE run</a></h4><p>Cageside Seats reports that Bella said on The Nikki &amp; Brie Show that she felt she hadn’t stood up for herself enough during her most recent stint with WWE.</p>
+<ul class="sources"><li><a href="https://www.cagesideseats.com/rumor-round-up/494859/rumor-roundup-jan-2-2027-nikki-bella-issue-vince-mcmahon-docuseries-wwe-signings-aew-tna">Cageside Seats</a> — published 2027-01-02T06:00:00Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
-<article><h4><a href="https://411mania.com/wrestling/winfrees-wwe-smackdown-review-1-01-27/">Cody Rhodes faces Baron Corbin on SmackDown</a></h4><p>Robert Winfree’s review for 411mania covers the Rhodes-Corbin matchup and the rest of WWE’s New Year’s Day SmackDown.</p>
-<ul class="sources"><li><a href="https://411mania.com/wrestling/winfrees-wwe-smackdown-review-1-01-27/">411mania</a> — published 2027-01-02T04:09:35Z; retrieved 2027-01-02T05:00:03Z</li></ul>
+<article><h4><a href="https://411mania.com/wrestling/halls-smackdown-review-1-1-27/">Thomas Hall weighs in on WWE’s first SmackDown of 2027</a></h4><p>411mania’s Thomas Hall reviews the Jan. 1 edition of SmackDown.</p>
+<ul class="sources"><li><a href="https://411mania.com/wrestling/halls-smackdown-review-1-1-27/">411mania</a> — published 2027-01-02T08:43:11Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
 <h3>Meltzer 5-Star+ Ratings</h3>
 <div class="scoreboard" tabindex="0"><table>
@@ -1500,87 +1583,110 @@ blockquote{margin:1rem 0;background:var(--panel);border-inline-start:.25rem soli
 <td>5</td>
 </tr>
 </tbody></table></div>
-<ul class="sources"><li><a href="https://en.wikipedia.org/wiki/List_of_professional_wrestling_matches_rated_5_or_more_stars_by_Dave_Meltzer">Wikipedia · Dave Meltzer 5★+ list</a> — published time unknown; retrieved 2027-01-02T05:00:10Z</li></ul>
+<ul class="sources"><li><a href="https://en.wikipedia.org/wiki/List_of_professional_wrestling_matches_rated_5_or_more_stars_by_Dave_Meltzer">Wikipedia · Dave Meltzer 5★+ list</a> — published time unknown; retrieved 2027-01-02T11:00:10Z</li></ul>
 </section>
 <section id="desk-6"><h2>📱 From Your Feeds</h2>
 <h3>YouTube</h3>
+<article><h4><a href="https://www.youtube.com/watch?v=PskwR4u807w">BREAKING: US, ISRAEL TARGET IRAN SUPREME LEADER In Return To FULL SCALE War</a></h4><p>New video from Breaking Points, posted Jan 1 at 7:58 PM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=PskwR4u807w">Breaking Points</a> — published 2027-01-02T00:58:03Z; retrieved 2027-01-02T11:00:03Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/shorts/tJ8yvlGE7Ho">Voters Aren’t Stupid—But AIPAC PROPAGANDA Is Powerful</a></h4><p>New video from Glenn Greenwald, posted Jan 1 at 11:21 AM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/tJ8yvlGE7Ho">Glenn Greenwald</a> — published 2027-01-01T16:21:52Z; retrieved 2027-01-02T11:00:04Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/watch?v=y2NsgsVaFic">CHESS SPEEDRUN FROM 100 to 2000 &#40;Episode 1&#41;</a></h4><p>New video from GothamChess, posted Jan 1 at 1:45 PM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=y2NsgsVaFic">GothamChess</a> — published 2027-01-01T18:45:08Z; retrieved 2027-01-02T11:00:03Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/shorts/W9rceEK5diE">Almost Almost Jynxzi 😂</a></h4><p>New video from GothamChess, posted Jan 1 at 9:45 AM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/W9rceEK5diE">GothamChess</a> — published 2027-01-01T14:45:03Z; retrieved 2027-01-02T11:00:03Z</li></ul>
+</article>
 <article><h4><a href="https://www.youtube.com/shorts/5JlOa8r0vG0">Get bro in the DUNK CONTEST ASAP😤</a></h4><p>New video from House of Highlights, posted Jan 1 at 11:15 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/shorts/5JlOa8r0vG0">House of Highlights</a> — published 2027-01-02T04:15:46Z; retrieved 2027-01-02T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/5JlOa8r0vG0">House of Highlights</a> — published 2027-01-02T04:15:46Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
 <article><h4><a href="https://www.youtube.com/watch?v=zdbo1Anq4dU">The Thompson Brothers Show Off Their INSANE ATHLETICISM 🤯🔥</a></h4><p>New video from House of Highlights, posted Jan 1 at 11:01 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/watch?v=zdbo1Anq4dU">House of Highlights</a> — published 2027-01-02T04:01:53Z; retrieved 2027-01-02T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=zdbo1Anq4dU">House of Highlights</a> — published 2027-01-02T04:01:53Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
 <article><h4><a href="https://www.youtube.com/shorts/mR7LY9Cf_jA">LeBron was literally THIS CLOSE😭🤏</a></h4><p>New video from House of Highlights, posted Jan 1 at 10:48 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/shorts/mR7LY9Cf_jA">House of Highlights</a> — published 2027-01-02T03:48:26Z; retrieved 2027-01-02T05:00:04Z</li></ul>
-</article>
-<article><h4><a href="https://www.youtube.com/watch?v=jQULok9ibaQ">LeBron Proves He's STILL the KING 👑 Drops a Triple-Double vs Bucks 🔥</a></h4><p>New video from House of Highlights, posted Jan 1 at 10:37 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/watch?v=jQULok9ibaQ">House of Highlights</a> — published 2027-01-02T03:37:28Z; retrieved 2027-01-02T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/mR7LY9Cf_jA">House of Highlights</a> — published 2027-01-02T03:48:26Z; retrieved 2027-01-02T11:00:03Z</li></ul>
 </article>
 <article><h4><a href="https://www.youtube.com/watch?v=vVmMv6e3wmY">Jaren Jackson Jr. and Neemias Queta Get HEATED 😳🔥</a></h4><p>New video from House of Highlights, posted Jan 1 at 10:17 PM ET.</p>
-<ul class="sources"><li><a href="https://www.youtube.com/watch?v=vVmMv6e3wmY">House of Highlights</a> — published 2027-01-02T03:17:24Z; retrieved 2027-01-02T05:00:04Z</li></ul>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=vVmMv6e3wmY">House of Highlights</a> — published 2027-01-02T03:17:24Z; retrieved 2027-01-02T11:00:03Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/shorts/NZgXuBWnTlw">Point LeBron making up NEW MOVES😭</a></h4><p>New video from House of Highlights, posted Jan 1 at 10:13 PM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/NZgXuBWnTlw">House of Highlights</a> — published 2027-01-02T03:13:50Z; retrieved 2027-01-02T11:00:03Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/watch?v=qnd0yE2eKMw">Tactical Fireworks to Start 2027&#33;</a></h4><p>New video from John Bartholomew, posted Jan 1 at 10:00 AM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=qnd0yE2eKMw">John Bartholomew</a> — published 2027-01-01T15:00:12Z; retrieved 2027-01-02T11:00:04Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/shorts/7bm5vXsAOhc">Can You Study for 2 Years Without Getting Any Result?</a></h4><p>New video from Mischa van den Berg, posted Jan 1 at 12:05 PM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/7bm5vXsAOhc">Mischa van den Berg</a> — published 2027-01-01T17:05:13Z; retrieved 2027-01-02T11:00:04Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/shorts/K0UTroZ3_Mg">You Can Change Your Life Completely in One Year</a></h4><p>New video from Mischa van den Berg, posted Jan 1 at 6:06 AM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/shorts/K0UTroZ3_Mg">Mischa van den Berg</a> — published 2027-01-01T11:06:32Z; retrieved 2027-01-02T11:00:04Z</li></ul>
+</article>
+<article><h4><a href="https://www.youtube.com/watch?v=FSuAT7qgHxI">Anthropic Situation got worse</a></h4><p>New video from The PrimeTime, posted Jan 1 at 5:42 PM ET.</p>
+<ul class="sources"><li><a href="https://www.youtube.com/watch?v=FSuAT7qgHxI">The PrimeTime</a> — published 2027-01-01T22:42:54Z; retrieved 2027-01-02T11:00:04Z</li></ul>
 </article>
 <h3>Around the Web</h3>
 <article><h4><a href="https://www.budgetbytes.com/pork-fried-rice/">Pork Fried Rice</a></h4><p>New from Budget Bytes, posted Jan 1 at 9:30 AM ET.</p>
-<ul class="sources"><li><a href="https://www.budgetbytes.com/pork-fried-rice/">Budget Bytes</a> — published 2027-01-01T14:30:00Z; retrieved 2027-01-02T05:00:05Z</li></ul>
+<ul class="sources"><li><a href="https://www.budgetbytes.com/pork-fried-rice/">Budget Bytes</a> — published 2027-01-01T14:30:00Z; retrieved 2027-01-02T11:00:05Z</li></ul>
 </article>
 <article><h4><a href="https://www.dedoimedo.com/games/civilization-2-linux-setup.html">Civilization II works rather nicely on Linux via WINE</a></h4><p>New from Dedoimedo, posted Jan 1 at 7:00 AM ET.</p>
-<ul class="sources"><li><a href="https://www.dedoimedo.com/games/civilization-2-linux-setup.html">Dedoimedo</a> — published 2027-01-01T12:00:00Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.dedoimedo.com/games/civilization-2-linux-setup.html">Dedoimedo</a> — published 2027-01-01T12:00:00Z; retrieved 2027-01-02T11:00:05Z</li></ul>
+</article>
+<article><h4><a href="https://distrowatch.com/13089">Distribution Release: MocaccinoOS 27.01</a></h4><p>New from DistroWatch, posted Jan 2 at 5:05 AM ET.</p>
+<ul class="sources"><li><a href="https://distrowatch.com/13089">DistroWatch</a> — published 2027-01-02T10:05:41Z; retrieved 2027-01-02T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://distrowatch.com/13088">Distribution Release: iDeal OS 2027.01.01</a></h4><p>New from DistroWatch, posted Jan 1 at 9:16 AM ET.</p>
-<ul class="sources"><li><a href="https://distrowatch.com/13088">DistroWatch</a> — published 2027-01-01T14:16:55Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://distrowatch.com/13088">DistroWatch</a> — published 2027-01-01T14:16:55Z; retrieved 2027-01-02T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://www.ghacks.net/2027/01/01/android-developer-verification-global-2027/">Android Developer Verification Goes Global in January 2027: What Changes for App Installs</a></h4><p>New from gHacks, posted Jan 1 at 9:50 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/android-developer-verification-global-2027/">gHacks</a> — published 2027-01-01T14:50:59Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/android-developer-verification-global-2027/">gHacks</a> — published 2027-01-01T14:50:59Z; retrieved 2027-01-02T11:00:07Z</li></ul>
 </article>
 <article><h4><a href="https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/">Ladybird Browser Alpha Arrives on Windows With Direct3D Rendering and a Sandbox for Web Content</a></h4><p>New from gHacks, posted Jan 1 at 7:18 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/">gHacks</a> — published 2027-01-01T12:18:10Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/">gHacks</a> — published 2027-01-01T12:18:10Z; retrieved 2027-01-02T11:00:07Z</li></ul>
 </article>
 <article><h4><a href="https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/">Second Seat Turns One Windows 11 PC Into Two Gaming Seats Sharing One Graphics Card</a></h4><p>New from gHacks, posted Jan 1 at 6:41 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/">gHacks</a> — published 2027-01-01T11:41:11Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/">gHacks</a> — published 2027-01-01T11:41:11Z; retrieved 2027-01-02T11:00:07Z</li></ul>
 </article>
 <article><h4><a href="https://www.ghacks.net/2027/01/01/nsa-cryptography-warning-dsa-p256-ed25519/">NSA Cryptography Warning Names DSA, P-256 and Ed25519 Among Algorithms to Replace Quickly</a></h4><p>New from gHacks, posted Jan 1 at 6:36 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/nsa-cryptography-warning-dsa-p256-ed25519/">gHacks</a> — published 2027-01-01T11:36:55Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/nsa-cryptography-warning-dsa-p256-ed25519/">gHacks</a> — published 2027-01-01T11:36:55Z; retrieved 2027-01-02T11:00:07Z</li></ul>
 </article>
 <article><h4><a href="https://www.ghacks.net/2027/01/01/thick-as-thieves-open-source-github/">Thick as Thieves Goes Open Source, and the Full 27.5GB Game Content Is on GitHub</a></h4><p>New from gHacks, posted Jan 1 at 6:23 AM ET.</p>
-<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/thick-as-thieves-open-source-github/">gHacks</a> — published 2027-01-01T11:23:43Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.ghacks.net/2027/01/01/thick-as-thieves-open-source-github/">gHacks</a> — published 2027-01-01T11:23:43Z; retrieved 2027-01-02T11:00:07Z</li></ul>
 </article>
 <article><h4><a href="https://jerseydigs.com/magnolia-square-at-princeton/">Toll Brothers Introduces an Exclusive Collection of 24 Luxury Townhomes in Princeton</a></h4><p>New from Jersey Digs, posted Jan 1 at 9:00 AM ET.</p>
-<ul class="sources"><li><a href="https://jerseydigs.com/magnolia-square-at-princeton/">Jersey Digs</a> — published 2027-01-01T14:00:55Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://jerseydigs.com/magnolia-square-at-princeton/">Jersey Digs</a> — published 2027-01-01T14:00:55Z; retrieved 2027-01-02T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://knickerblogger.net/2027/01/knicks-morning-news-2027-01-01/">Knicks Morning News &#40;2027.01.01&#41;</a></h4><p>New from KnickerBlogger, posted Jan 1 at 6:10 AM ET.</p>
-<ul class="sources"><li><a href="https://knickerblogger.net/2027/01/knicks-morning-news-2027-01-01/">KnickerBlogger</a> — published 2027-01-01T11:10:08Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://knickerblogger.net/2027/01/knicks-morning-news-2027-01-01/">KnickerBlogger</a> — published 2027-01-01T11:10:08Z; retrieved 2027-01-02T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://www.osnews.com/story/147407/menuetos-gets-window-previews/">MenuetOS gets window previews</a></h4><p>New from OSnews, posted Jan 1 at 6:51 PM ET.</p>
-<ul class="sources"><li><a href="https://www.osnews.com/story/147407/menuetos-gets-window-previews/">OSnews</a> — published 2027-01-01T23:51:02Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.osnews.com/story/147407/menuetos-gets-window-previews/">OSnews</a> — published 2027-01-01T23:51:02Z; retrieved 2027-01-02T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://www.osnews.com/story/147401/enlightenment-0-28-1-released/">Enlightenment 0.28.1 released</a></h4><p>New from OSnews, posted Jan 1 at 6:44 PM ET.</p>
-<ul class="sources"><li><a href="https://www.osnews.com/story/147401/enlightenment-0-28-1-released/">OSnews</a> — published 2027-01-01T23:44:40Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.osnews.com/story/147401/enlightenment-0-28-1-released/">OSnews</a> — published 2027-01-01T23:44:40Z; retrieved 2027-01-02T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://www.osnews.com/story/147404/felix86-27-01-released-now-runs-more-x86-games-on-risc-v-faster/">Felix86 27.01 released, now runs more x86 games on RISC-V, faster</a></h4><p>New from OSnews, posted Jan 1 at 4:02 PM ET.</p>
-<ul class="sources"><li><a href="https://www.osnews.com/story/147404/felix86-27-01-released-now-runs-more-x86-games-on-risc-v-faster/">OSnews</a> — published 2027-01-01T21:02:01Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.osnews.com/story/147404/felix86-27-01-released-now-runs-more-x86-games-on-risc-v-faster/">OSnews</a> — published 2027-01-01T21:02:01Z; retrieved 2027-01-02T11:00:06Z</li></ul>
 </article>
 <article><h4><a href="https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search">AI is killing the web. What’s coming next?</a></h4><p>New from Planet Money, posted Jan 1 at 5:00 PM ET.</p>
-<ul class="sources"><li><a href="https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search">Planet Money</a> — published 2027-01-01T22:00:00Z; retrieved 2027-01-02T05:00:06Z</li></ul>
-</article>
-<article><h4><a href="https://xkcd.com/3345/">Cover</a></h4><p>New from xkcd, posted Jan 1 at 12:00 AM ET.</p>
-<ul class="sources"><li><a href="https://xkcd.com/3345/">xkcd</a> — published 2027-01-01T05:00:00Z; retrieved 2027-01-02T05:00:06Z</li></ul>
+<ul class="sources"><li><a href="https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search">Planet Money</a> — published 2027-01-01T22:00:00Z; retrieved 2027-01-02T11:00:06Z</li></ul>
 </article>
 </section>
-<section id="sign-off"><h2>Sign-off</h2><p>Data desk: The public r/squaredcircle feed failed to load. Friday’s NBA scores, index quotes, Treasury and mortgage rates, and WTI and gold futures were unavailable. WTI is spot only. No weekly comparison this edition. That’s the late desk. See you at six for coffee and pork roll.</p></section>
+<section id="sign-off"><h2>Sign-off</h2><p>Data desk: The public r/squaredcircle feed didn’t load. Treasury and mortgage rates weren’t verified. The Dec. 31 index and futures snapshots predate Friday’s strikes. That’s your Saturday morning Juice. Make mine pork roll, egg and cheese.</p></section>
 <section class="disclosure" id="disclosure"><h2>Data desk disclosure</h2><ul>
 <li>Weather, markets and sports are snapshots taken at the times linked below. They may change after the edition cutoff.</li>
 <li>Article leads are up to three of the newest items per source from the 24 hours before the cutoff, as in the linked producer. 48 public article pages were read to check them; blocked or paywalled pages were not read further.</li>
 <li>The public Reddit listing could not be read. No personal Reddit feed is connected.</li>
 <li>Gas prices are averages. No local pump price or mortgage quote was verified.</li>
-<li>24 of 30 watchlist instruments verified. Times are UTC where shown. Except for Juice, changes compare with the prior daily close or fixing.</li>
-<li>Unavailable quotes: GSPC, DJI, IXIC, RUT, CL=F, GC=F.</li>
+<li>30 of 30 watchlist instruments verified. Times are UTC where shown. Except for Juice, changes compare with the prior daily close or fixing.</li>
 <li>Stock Analysis changes compare regular-session prices, not dividend-adjusted returns. Its reported 52-week ranges link to the separate quote pages and run up to retrieval.</li>
+<li>Juice rows are published Yahoo Finance snapshots, not live exchange observations. Changes use provider baselines which may be older than the previous close. Futures retain their listed contract month. Rows marked intraday are not closing prices.</li>
 <li>Some league data was unavailable. Only verified fixtures are shown.</li>
 <li>NBA, NFL, Premier League, La Liga and Serie A results come from FixtureDownload’s public season feeds: final scores and fixtures only, without live status or TV listings.</li>
 <li>Season records use final results as retrieved. Soccer records cover domestic leagues; recent form can include other competitions.</li>
 <li>Meltzer 5-Star+ Ratings are parsed from Wikipedia’s list. It is secondary reference data, not Observer-verified, and the newest ratings can lag.</li>
-<li>49 of 51 article leads became briefs: 23 checked against article text, 23 from the publisher feed summary only and 3 from the headline alone.</li>
-<li>Indexes: unavailable</li>
+<li>53 of 55 article leads became briefs: 19 checked against article text, 30 from the publisher feed summary only and 4 from the headline alone.</li>
 <li>Treasury Rates: unavailable</li>
 <li>Weekly Review or Outlook: not admitted</li>
 <li>Major Show Spotlight: not admitted</li>
